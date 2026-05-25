@@ -1,0 +1,2304 @@
+{
+    "archived_at": "2026-05-12T18:54:53+00:00",
+    "month": "2025-11",
+    "plugin_version": "1.3.8",
+    "conversation_count": 19,
+    "conversations": [
+        {
+            "id": "391",
+            "session_id": "import_5b3572110208e22dd6ef7036df2e8c6a",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-05 20:31:48",
+            "updated_at": "2025-11-05 20:35:13",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "5153",
+                    "conversation_id": "391",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-05 20:31:48"
+                },
+                {
+                    "id": "5154",
+                    "conversation_id": "391",
+                    "role": "user",
+                    "content": "I’m looking for rental assistance,I’m a furloughed TSA  officer and I have 4 children",
+                    "created_at": "2025-11-05 20:31:48"
+                },
+                {
+                    "id": "5155",
+                    "conversation_id": "391",
+                    "role": "assistant",
+                    "content": "I understand this must be a tough time for you. My focus is on school and family support in Georgia. \n\nFor help with housing or rental assistance, I recommend visiting housing-justice.org. They have resources and links to programs that can help with rent and housing issues.\n\nIf you need help with school-related issues or questions about your children’s education, I can guide you on that too. \n\nWould you like information about school or student rights?",
+                    "created_at": "2025-11-05 20:31:48"
+                },
+                {
+                    "id": "5156",
+                    "conversation_id": "391",
+                    "role": "user",
+                    "content": "How do you contact a representative",
+                    "created_at": "2025-11-05 20:31:48"
+                },
+                {
+                    "id": "5157",
+                    "conversation_id": "391",
+                    "role": "assistant",
+                    "content": "I understand you're looking to contact someone for support. \n\nIf you want help or want to talk to someone at Georgia Appleseed, you can fill out our referral form at FAIRform.org or call us at (678) 336-7242. \n\nWe can connect you with the right resources or support for your situation. \n\nWould you like me to help you with the referral process or give you more information about school and family support?",
+                    "created_at": "2025-11-05 20:31:48"
+                }
+            ]
+        },
+        {
+            "id": "390",
+            "session_id": "import_c4563055e1af096b989f1e92d2ac4ec4",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-06 20:22:55",
+            "updated_at": "2025-11-06 20:30:07",
+            "message_count": "31",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "5137",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "Well, we lost the house because of the transport",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5152",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Of course. Here are simple steps to find the form:\n\n1. Open your web browser and go to FAIRform.org.\n2. Once the page loads, look for options like \"Get Help\" or \"Referral.\"\n3. Click on the link or button that says \"Fill out the referral form\" or similar.\n4. Follow the prompts to provide your contact info and describe your situation.\n5. Submit the form once you're done.\n\nIf the website still doesn’t work for you, please call us at (678) 336-7242, and we can help you over the phone or find another way to get your information.\n\nWould you like me to stay on the line while you try, or do you want to call now?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5151",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "More instructions",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5150",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "I'm sorry you're having trouble finding the form. The link to our referral form is FAIRform.org. \n\nIf you still can't access it, you can also call us at (678) 336-7242, and we can help you or take your information over the phone. \n\nWould you like me to give you more instructions on how to find the form, or do you want to call us directly?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5149",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "I can’t find your form online though",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5148",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "That’s great to hear. Remember, when you submit the form, include all the details you shared here so the school or district understands your situation.\n\nIf you need any more help or have questions later, I’m here for you. You can also reach out to Georgia Appleseed by filling out our referral form or calling us at (678) 336-7242.\n\nWould you like me to send you the link to the form again, or is there anything else I can do to support you right now?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5147",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "I think I’m OK so far",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5146",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Thank you for sharing all that. It sounds like your children’s situation is very complex and hard. \n\nWhen filling out the referral form, you can explain that your children are on IEPs (Individualized Education Programs) and that their transportation was changed because of McKinney Vento. Mention that it took nine weeks for the special education bus to start, and that this has affected their school placement and support.\n\nYou might say something like:  \n*\"My children have IEPs and are on the regular bus. Due to temporary displacement and court issues, their transportation was changed through McKinney Vento. It took nine weeks for the special education bus to start, which affected their school placement and support.\"*\n\nWould you like me to help you write a full paragraph for the form or review what you've written?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5145",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "Well, it’s not just the contractor so we were temporarily displaced because of the contractor and because I had to go through court we had to stay at my mom‘s house which is the same distance from the school as our home when I requested transportation it took them nine weeks before sending a special education bus My children have IEP’s and they are on the regular education bus. So McKinney Vento’s bus service changed my children’s placement according to idea.",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5144",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. That sounds very difficult. \n\nWhen filling out the form, you can explain that your family is temporarily displaced because of contractor issues. Be sure to include details about how this has affected your child's school attendance or enrollment.\n\nIf you need help with what to write or want me to review your description before submitting, just let me know. \n\nWould you like me to help you draft what to include on the form?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5143",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "Temporary displacement due to contractor issues",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5142",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "I can help you with that. \n\nHere are simple steps to fill out the referral form:\n\n1. Go to FAIRform.org.\n2. Choose the option for the type of help you need, like school discipline or enrollment.\n3. Fill in your contact information and details about your situation.\n4. Describe what happened and what kind of support you’re looking for.\n5. Submit the form.\n\nIf you want, I can give you more specific guidance based on your situation. Would you like to tell me more about what happened or what kind of help you need?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5141",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "Yes please",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5140",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Thank you for clarifying. You can fill out our referral form to get help with educational issues, including school discipline, enrollment, or special education. \n\nHere is the link to the form: FAIRform.org\n\nPlease remember, the form is only for educational issues, not for housing. \n\nWould you like me to guide you through filling out the form, or do you need any other support?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5139",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "No just the form for help",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5138",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "That sounds very hard. Losing housing because of transportation issues is a serious problem. \n\nWhile Georgia Appleseed mainly helps with school and education issues, I want to make sure you get the right help. If your housing problems are linked to your child's education or school enrollment, we might be able to support you.\n\nFor help with housing outside of school, I recommend visiting housing-justice.org. \n\nWould you like me to connect you to resources for housing or support with your child's school?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5122",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5136",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "I'm really sorry to hear that. I understand this situation is very difficult. \n\nGeorgia Appleseed’s focus is on education and family support. If your housing issues are related to school or education, we might be able to help. But for housing problems, you should visit housing-justice.org for resources and support.\n\nWould you like me to help you find resources for housing or support with school issues?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5135",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "What if it caused me to lose my house?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5134",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Georgia Appleseed can support families like yours by helping you understand your rights and guiding you on how to ask the school or district for the transportation your child needs. \n\nIf you want more detailed help, you can fill out our referral form or call us at (678) 336-7242. We can connect you with someone who can work with the school on your behalf.\n\nWould you like me to give you the link to the referral form or tell you more about how we can assist?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5133",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "How can Appleseed help?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5132",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "I'm sorry you're having this trouble. It’s unfair for your child to go without transportation for so long.\n\nSince it’s been two years without help, you might consider reaching out to a local organization or advocacy group for support. \n\nWould you like me to tell you how to contact Georgia Appleseed for help with this situation? Or do you want information about your child's rights under McKinney Vento?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5131",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "I did follow up it’s been 2 years with no bus no compensation",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5130",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Great job requesting transportation. If you haven't heard back or if there’s a problem, you can follow up with the school or district.\n\nDo you want help with what to say when you follow up, or do you need information about your child’s rights under McKinney Vento?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5129",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "I did request it",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5128",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Transportation is an important part of McKinney Vento. If your child needs help getting to school, the school district should provide transportation if your child qualifies.\n\nWould you like me to explain how to request transportation help or how to check if your child qualifies?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5127",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "Transportation",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5126",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. McKinney Vento is a program that helps students who don’t have a stable place to live. \n\nAre you trying to get help for your child with school enrollment, transportation, or other support? Or do you have a specific question about McKinney Vento?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5125",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "Yes McKinney Vento",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5124",
+                    "conversation_id": "390",
+                    "role": "assistant",
+                    "content": "I'm here to support you. Can you tell me more about what’s going on? Are you having a problem with school or your child's education?",
+                    "created_at": "2025-11-06 20:22:55"
+                },
+                {
+                    "id": "5123",
+                    "conversation_id": "390",
+                    "role": "user",
+                    "content": "I could use some help",
+                    "created_at": "2025-11-06 20:22:55"
+                }
+            ]
+        },
+        {
+            "id": "389",
+            "session_id": "import_74ab6b57d93e5e1a93fb4a2d7fae594f",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-07 18:55:47",
+            "updated_at": "2025-11-08 14:06:02",
+            "message_count": "141",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4981",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4982",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If a notice did not provide the language of what rights the child has, will the tribunal continue?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4983",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear you're concerned about the notice.  \n\nIn school discipline cases, the notice should include information about the child's rights, including the right to a tribunal or hearing. If the notice did not include this information, it could be a problem.  \n\nUsually, the tribunal (the formal meeting to decide discipline) cannot go forward properly if the parent or guardian was not given clear notice of the child's rights.  \n\nWould you like me to explain what steps you can take if the notice was incomplete? Or do you want to know more about how tribunals work?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4984",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Explain what steps to take if the notice was incomplete",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4985",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the notice was incomplete, here are some steps you can consider:\n\n1. **Review the notice carefully** — Check what information was included and what was missing.\n2. **Contact the school** — Call or email the school to ask for a complete notice that explains the child's rights and the tribunal process.\n3. **Request a new or updated notice** — You can ask the school to send you the correct notice with all the necessary information.\n4. **Document everything** — Keep copies of all notices, emails, and conversations.\n5. **Consider asking for help** — If you need support, you can fill out our referral form or call Georgia Appleseed at (678) 336-7242 for guidance.\n\nWould you like me to help you find the school’s contact information or give you a sample letter to request the complete notice?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4986",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can the tribunal be dismissed based on an incomplete notice?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4987",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, if the notice was incomplete, it might be possible to ask for the tribunal to be dismissed or delayed.  \n\nThe notice should clearly tell you about the child's rights and the process. If it didn’t, the school might need to fix that before moving forward.  \n\nWould you like help with what to say to the school or how to request a delay or dismissal?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4988",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Dismissal",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4989",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "To ask for the tribunal to be dismissed because of an incomplete notice, you can do the following:\n\n1. **Write a letter or email** to the school or the district.  \n2. **Explain** that the notice was incomplete and that the tribunal cannot proceed properly without full information.  \n3. **Request** that the tribunal be dismissed or postponed until the school provides a proper notice with all the necessary rights and information.  \n4. **Keep a copy** of your request for your records.  \n\nWould you like me to help you with a sample letter or email to send to the school?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4990",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4991",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple sample letter you can use to ask the school to dismiss or postpone the tribunal because of an incomplete notice:\n\n---\n\n**[Your Name]**  \n**[Your Address]**  \n**[City, State, ZIP]**  \n**[Email or Phone Number]**  \n\n**[Date]**  \n\n**[School Name]**  \n**[School Address]**  \n**[City, State, ZIP]**  \n\nDear [Principal or District Contact],  \n\nI am writing because I received a notice about the upcoming tribunal for my child, but the notice did not include information about my child's rights or the process.  \n\nBecause of this, I believe the tribunal cannot be fair or proper without full information. I kindly ask that the tribunal be dismissed or postponed until I receive a complete notice that explains all the rights and procedures.  \n\nPlease send me the full notice as soon as possible. Thank you for your attention to this matter.  \n\nSincerely,  \n[Your Name]  \n\n---\n\nWould you like me to help you customize this further?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4992",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can I request dismissal at the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4993",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, you can request that the tribunal be dismissed or postponed during the hearing.  \n\nIf you believe the notice was incomplete or there was a problem with the process, you can tell the hearing officer or panel that you want to pause or dismiss the hearing until the issue is fixed.  \n\nIt’s helpful to explain why you’re asking for this, such as not having enough information or rights explained.  \n\nWould you like me to suggest what you can say during the hearing to make this request?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4994",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can I request it be dismissed and the student returned to school?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4995",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "You can ask the hearing officer or panel to dismiss the tribunal if there are problems, like an incomplete notice.  \n\nHowever, whether the child can be returned to school right away depends on the specific situation and school rules. Often, the school might need to follow certain steps before returning the student, especially if there was a disciplinary issue.  \n\nIf you want the child to go back to school immediately, you can ask for that during the hearing, but it’s best to explain your reasons clearly.  \n\nWould you like help with what to say during the hearing or how to make that request?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4996",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4997",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple way to ask during the hearing for the tribunal to be dismissed and for the child to return to school:\n\n---\n\n**\"I believe the tribunal should be dismissed because the notice was incomplete and did not explain the child's rights. I request that the tribunal be dismissed so we can ensure the process is fair. Also, I ask that my child be allowed to return to school while we work to resolve this issue.\"**\n\n---\n\nYou can say this calmly during the hearing. It’s good to explain your reasons clearly and politely.  \n\nWould you like me to help you prepare for what to say if the hearing officer or panel asks questions?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4998",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "4999",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Great! Here are some simple tips and example responses you can use if the hearing officer or panel asks questions:\n\n**1. If they ask why you want the tribunal dismissed:**  \n*\"Because I believe the notice was incomplete and didn't explain my child's rights. I want to make sure the process is fair.\"*\n\n**2. If they ask about returning the child to school:**  \n*\"I believe my child should be allowed to return to school while we fix these issues. It’s important for my child's education and well-being.\"*\n\n**3. If they ask if you agree with the discipline:**  \n*\"I am concerned about the process and want to make sure my child's rights are protected before making any decisions.\"*\n\n**4. If they ask for more information or reasons:**  \n*\"I want to ensure everything is fair and transparent. An incomplete notice makes it hard to participate properly.\"*\n\nWould you like me to help you practice what to say or prepare some questions you might want to ask the panel?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5000",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5001",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some questions you might consider asking the tribunal panel during the hearing:\n\n1. **\"Can you explain the process if I believe the notice was incomplete?\"**  \n2. **\"What steps will be taken to ensure my child's rights are protected?\"**  \n3. **\"If the tribunal is dismissed, what happens next?\"**  \n4. **\"Is my child allowed to return to school while we resolve this issue?\"**  \n5. **\"How will I receive a complete notice with all the necessary information?\"**  \n\nAsking these questions can help you understand what will happen next and make sure your child's rights are protected.  \n\nWould you like me to help you prepare your own questions or give you tips on how to ask them?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5002",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If a person is not listed as a witness but they completed the behavior referral, can I ask that it not be allowed since I can't cross examine that person?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5003",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "That’s a good question.  \n\nIn school tribunals, witnesses are usually people who can answer questions about what they saw or know. If someone only completed a behavior referral but is not called as a witness, you can ask that their statement or referral not be used as evidence in the tribunal.  \n\nYou can say something like:  \n*\"Since this person is not here to answer questions and be cross-examined, I request that their referral or statement not be considered as evidence.\"*  \n\nWould you like help with how to say this during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5004",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5005",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple way to ask during the hearing:\n\n---\n\n**\"Since this person is not here to answer questions and be cross-examined, I respectfully request that their referral or statement not be used as evidence in this tribunal.\"**\n\n---\n\nYou can say this calmly and clearly. It’s important to explain that you want to ensure the process is fair and that you have a chance to question anyone providing evidence.  \n\nWould you like me to help you prepare any other questions or statements for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5006",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If the statement from the school is not accurate, how do I challenge it?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5007",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If you believe the statement from the school is not accurate, you can challenge it during the tribunal.  \n\nHere’s what you can do:  \n- **Point out what you believe is wrong** and explain why.  \n- **Ask the person who made the statement to clarify or answer questions** if they are present.  \n- **Request to present your own evidence or witnesses** that support your version of the facts.  \n\nYou might say:  \n*\"I believe this statement is not accurate because [explain why]. I would like to ask questions or provide evidence that shows the correct information.\"*  \n\nWould you like help with specific words to challenge a statement or how to prepare your evidence?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5008",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5009",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s an example of what you might say during the hearing to challenge an inaccurate statement:\n\n---\n\n**\"I believe this statement is not accurate because [briefly explain your reason or what is wrong]. I would like to ask questions to clarify this or present evidence that shows the correct information.\"**\n\n---\n\nFor example, you could say:  \n*\"I believe this statement is not accurate because it says my child did something they did not do. I have a witness who saw what really happened, and I’d like to present their statement.\"*  \n\nWould you like help with how to introduce your evidence or ask questions during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5010",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5011",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some simple ways to introduce your evidence or ask questions during the hearing:\n\n**To introduce your evidence:**  \n*\"I would like to present this evidence because it shows what really happened.\"*  \nOr  \n*\"I have a witness who saw what happened, and I’d like to ask them questions.\"*\n\n**To ask questions to challenge the statement:**  \n*\"Can you clarify what you saw or know about this?\"*  \n*\"Is there any other information that might be different from what was written?\"*  \n*\"Can I ask the person who made this statement some questions?\"*\n\nThese questions help you get more information and challenge anything you believe is wrong.  \n\nWould you like me to help you prepare specific questions to ask or how to organize your evidence?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5012",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5013",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Great! Here are some example questions you can ask witnesses or the person who made the statement:\n\n1. **\"Can you tell us what you saw or know about this incident?\"**  \n2. **\"Did you see everything that happened?\"**  \n3. **\"Are you sure about what you wrote in the referral?\"**  \n4. **\"Have you spoken to anyone else about this?\"**  \n5. **\"Is there anything that might change what you believe happened?\"**  \n\nAnd if you want to present your own evidence, you can say:  \n*\"I have a witness who saw what really happened. I would like to ask them some questions.\"*  \n\nWould you like help with what questions to ask your witness or how to organize your evidence?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5014",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can you send me a transcript of this",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5015",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "I'm sorry, but I can't send a transcript directly. However, you can copy and save this conversation on your device.  \n\nWould you like me to help you with a summary or key points from what we discussed?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5016",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can the hearing officer speak to anyone about this before the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5017",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "In school tribunals, the hearing officer or panel generally should not speak with anyone about the case before the hearing.  \n\nThey are supposed to be neutral and fair, so talking to others about the case could affect that.  \n\nIf you think the hearing officer has spoken with someone about your case, you can mention it during the hearing or ask for the hearing to be postponed if you believe it affects fairness.  \n\nWould you like me to explain how to raise this concern during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5018",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5019",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s how you might raise that concern during the hearing:\n\n**\"I am concerned that the hearing officer has spoken with someone about this case before the hearing. I believe this could affect the fairness of the process. I request that the hearing be postponed or that the officer recuse themselves from this case.\"**\n\nYou can say this calmly and clearly. It’s important to explain your concern about fairness.  \n\nWould you like help with any other questions or statements to prepare for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5020",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If the officer recuses himself, can I request a dismissal?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5021",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the hearing officer recuses themselves, it means they step away from the case.  \n\nWhether you can request a dismissal depends on the situation. Usually, if the officer recuses themselves, the school or district will assign a new hearing officer or panel.  \n\nYou can ask the school or district what will happen next. If you believe the case should be dismissed because of fairness concerns, you can request that during the hearing or in writing.  \n\nWould you like help with what to say if you want to ask for a dismissal after the officer recuses?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5022",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "How can I ask the hearing officer if they've spoken with anyone about the case?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5023",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "You can ask the hearing officer directly and politely. Here’s an example of what you might say:\n\n**\"Before we begin, I want to ask if you have spoken with anyone about this case. I want to make sure the process is fair.\"**\n\nYou can also add:  \n**\"If you have spoken with someone, I would like to understand what was discussed.\"**\n\nIt’s best to ask calmly and respectfully.  \n\nWould you like me to help you prepare a simple question or suggest what to say if you want to ask during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5024",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5025",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple question you can ask during the hearing:\n\n**\"Have you spoken with anyone about this case before today? If so, what was discussed?\"**\n\nYou can say this calmly and politely. It helps you understand if the hearing officer has been involved in any discussions that could affect fairness.  \n\nWould you like more tips on how to ask this or how to respond if they say yes?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5026",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5027",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the hearing officer says yes and mentions they spoke with someone, you can respond like this:\n\n**\"Thank you for sharing. I am concerned that previous discussions might affect the fairness of this hearing. I ask that the hearing officer remain neutral and impartial.\"**\n\nThis keeps your concern clear and respectful.  \n\nWould you like help with what to say if the hearing officer responds or if you want to raise a different concern?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5028",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5029",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Great! If the hearing officer responds or if you want to raise a different concern, you might say:\n\n**\"I appreciate your honesty. My concern is that previous discussions could influence the fairness of this hearing. I kindly ask that you remain neutral and impartial during this process.\"**\n\nThis way, you’re politely expressing your concern and asking for fairness.  \n\nWould you like help with other questions to ask or statements to make during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5030",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5031",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some additional questions or statements you might consider during the hearing:\n\n1. **Questions to ask the hearing officer:**  \n   - *\"Can you confirm that you will remain neutral and fair during this hearing?\"*  \n   - *\"What steps will be taken to ensure all sides are heard fairly?\"*  \n   - *\"Will I have a chance to ask questions and present evidence?\"*  \n\n2. **Statements to support your case:**  \n   - *\"I want to make sure this process is fair and transparent.\"*  \n   - *\"I have evidence and witnesses that I believe will help clarify what really happened.\"*  \n   - *\"I respectfully ask that my child's rights be protected during this process.\"*  \n\nWould you like me to help you prepare specific questions or statements based on your situation?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5032",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Who is the actual custodian of school records?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5033",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "In schools, the custodian of school records is usually the school’s principal or the school district’s records officer.  \n\nThey are responsible for keeping and protecting records like attendance, grades, and discipline records.  \n\nIf you want to see your child's records or have questions about them, you can ask the school or district for access.  \n\nWould you like help with how to request your child's records or where to find more information?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5034",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Is a picture of the evidence allowed?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5035",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, a picture of evidence is generally allowed.  \n\nIf you have a photo that shows what really happened or supports your case, you can usually bring it to the hearing or provide it to the school.  \n\nWould you like advice on how to present the picture or tips on what to include when showing evidence?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5036",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "So, the actual physical evidence is not required?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5037",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "That's correct. You don't need to have the physical evidence if you have a clear picture or photo of it.  \n\nA photo can be a good way to show what you are talking about. Just make sure the picture is clear and shows what you want to prove.  \n\nWould you like tips on how to organize or present your photos as evidence?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5038",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "What if the picture is not clear?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5039",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the picture is not clear, it might be harder for others to understand what it shows.  \n\nYou can try to improve it by taking a new photo in good lighting or from a better angle.  \n\nIf that's not possible, you can also explain what the picture is supposed to show and why it is important.  \n\nWould you like help with how to explain unclear photos or what to say if the picture isn’t very clear?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5040",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If the school provides a picture or video evidence, what questions do I ask to ensure it's proper?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5041",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the school provides a picture or video as evidence, here are some questions you can ask to make sure it’s proper:\n\n1. **\"When was this picture\/video taken?\"**  \n2. **\"Who took this picture\/video?\"**  \n3. **\"Was it taken in a way that shows what really happened?\"**  \n4. **\"Has the picture\/video been changed or edited?\"**  \n5. **\"Can I see the original or full version of this picture\/video?\"**  \n6. **\"Is there any other evidence that supports what this shows?\"**  \n\nThese questions help you understand if the evidence is reliable and fair.  \n\nWould you like help with how to ask these questions during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5042",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5043",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are simple ways to ask those questions during the hearing:\n\n1. **\"When was this picture or video taken?\"**  \n2. **\"Who took this picture or recorded this video?\"**  \n3. **\"Does this show what really happened?\"**  \n4. **\"Has this picture or video been changed or edited in any way?\"**  \n5. **\"Can I see the original or full version of this?\"**  \n6. **\"Is there other evidence that supports what this shows?\"**  \n\nYou can ask these questions calmly and clearly to make sure the evidence is fair and accurate.  \n\nWould you like help with anything else for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5044",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If the witness presenting the information was not a witness to the actual incident, can I object to their testimony?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5045",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, you can object if the person giving information was not a witness to the actual incident.  \n\nYou can say something like:  \n*\"I object because this person was not present during the incident and cannot speak to what happened.\"*  \n\nThis helps ensure that only firsthand, reliable information is considered.  \n\nWould you like help with how to raise this objection during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5046",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5047",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple way to raise that objection during the hearing:\n\n**\"I would like to object because this person was not present during the incident and cannot speak to what actually happened. I believe only witnesses who saw the incident firsthand should provide testimony.\"**\n\nYou can say this politely and clearly. It helps keep the focus on firsthand evidence.  \n\nWould you like help with what to say if the hearing officer asks why you’re objecting or how to respond to their questions?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5048",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5049",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the hearing officer asks why you’re objecting or questions your objection, you can respond simply:\n\n**\"Because this person did not see or experience what happened, I believe their testimony should not be considered as evidence.\"**\n\nOr:\n\n**\"I am concerned that this testimony is not based on firsthand knowledge, and I want to make sure only direct witnesses speak about what they saw.\"**\n\nThese responses explain your concern clearly and politely.  \n\nWould you like me to help you prepare more responses or questions for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5050",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5051",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some additional responses and questions you might find helpful during the hearing:\n\n**Responses if the hearing officer questions your objection:**  \n- *\"My concern is that this testimony is not based on what the person actually saw or experienced.\"*  \n- *\"I want to ensure the evidence is reliable and based on firsthand knowledge.\"*  \n- *\"I believe only witnesses who saw the incident should give testimony.\"*\n\n**Questions you can ask the hearing officer or panel:**  \n- *\"Can you confirm that only firsthand witnesses will be allowed to testify?\"*  \n- *\"What rules are in place to ensure the evidence is based on direct knowledge?\"*  \n- *\"Will I have a chance to ask questions or challenge evidence that is not based on direct observation?\"*\n\nWould you like me to help you craft specific questions or responses based on your situation?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5052",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "What if the witnesses don't have firsthand knowledge?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5053",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If witnesses don’t have firsthand knowledge—meaning they didn’t see or experience what happened—you can raise that as a concern.  \n\nYou might say:  \n**\"I believe this witness does not have firsthand knowledge of what happened. I request that their testimony not be considered as evidence.\"**  \n\nOr ask:  \n**\"Can the panel confirm that only witnesses with direct, firsthand knowledge will be allowed to testify?\"**  \n\nWould you like help with what to say if witnesses don’t have firsthand knowledge or how to challenge their testimony?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5054",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5055",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some simple ways to address witnesses without firsthand knowledge:\n\n**If you want to challenge their testimony:**  \n*\"I believe this witness does not have direct knowledge of what happened. I request that their testimony not be considered as evidence.\"*  \n\n**If you want to ask the panel:**  \n*\"Can you confirm that only witnesses who saw or experienced what happened will give testimony?\"*  \n\n**If the witness is testifying about something they heard from someone else:**  \n*\"This witness is not a direct witness. I believe their testimony is based on what they heard from others, not what they saw or experienced.\"*  \n\nWould you like me to help you prepare a specific statement or question to use during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5056",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Does the child have to be present?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5057",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "In most school tribunals, the child has the right to be present during the hearing.  \n\nBeing there allows the child to hear what is said and to participate if they want to speak or respond.  \n\nIf the child is not present, it could affect the fairness of the process.  \n\nWould you like help with questions to ask about the child's presence or how to ensure they are allowed to attend?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5058",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If they are present, are they forced to speak?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5059",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "No, the child is not forced to speak if they don’t want to.  \n\nThey have the right to be there and listen, but they can choose whether or not to speak.  \n\nIf the child does want to speak, they can share their side. If not, they can simply listen.  \n\nWould you like help with what to say to support the child's choice or how to make sure they are comfortable during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5060",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If the child read a statement, can they be cross examined?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5061",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "In school tribunals, the child can be asked questions about their statement, but they are not usually cross-examined like in a court.  \n\nThe hearing officer or panel can ask the child questions to understand what they said. The child can also be asked if they want to add anything or clarify.  \n\nWould you like help with what questions to ask or how to support the child during this part?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5062",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can they be asked questions about the incident?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5063",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, the child can be asked questions about the incident if they are present at the hearing.  \n\nThe questions are usually about what they experienced or know. The goal is to understand their perspective.  \n\nWould you like help with what questions to ask the child or how to prepare the child for these questions?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5064",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5065",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some simple, supportive questions you can suggest to the child if they are asked about the incident:\n\n1. **\"Can you tell us what you saw or experienced?\"**  \n2. **\"How do you feel about what happened?\"**  \n3. **\"Is there anything else you want to tell us about the incident?\"**  \n4. **\"Would you like to add anything to what you already said?\"**  \n5. **\"Do you understand what the questions are asking?\"**  \n\nWhen helping a child prepare, remind them they can say:  \n- *\"I don’t want to answer that,\"* if they feel uncomfortable.  \n- Or, *\"I don’t remember,\"* if they don’t recall something.  \n\nWould you like me to help you craft specific questions for the child or tips on how to support them during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5066",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Opening statement",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5067",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple and supportive example of an opening statement you can use during the hearing:\n\n---\n\n**\"Hello, my name is [Your Name], and I am here to support my child. I believe there were issues with the notice and the process, and I want to make sure everything is fair. I hope we can go through this carefully so that my child's rights are protected. Thank you.\"**\n\n---\n\nWould you like help customizing this with your details or adding anything specific?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5068",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5069",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Please tell me your name or how you'd like to be addressed, and any specific concerns or points you'd like to include in your opening statement. I can then help you craft a personalized version.",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5070",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Include the notice does not spell out all the rights of the child. The description of the infraction does not match video evidence. The behavior referral does not match the infraction in the notice nor the video.",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5071",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a customized opening statement based on what you shared:\n\n---\n\n**\"Hello, my name is [Your Name], and I am here to support my child. I believe the notice does not clearly explain all of my child's rights. Also, the description of the infraction does not match the video evidence. Additionally, the behavior referral does not match the infraction listed in the notice or the video. I want to make sure everything is fair and that my child's rights are protected. Thank you.\"**\n\nWould you like me to help you with any other parts of the hearing or prepare questions to ask?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5072",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "More formal statement",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5073",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Certainly! Here's a more formal version of your opening statement:\n\n---\n\n**\"Good [morning\/afternoon], my name is [Your Name], and I am here to advocate on behalf of my child. I respectfully note that the notice provided does not clearly outline all of my child's rights. Furthermore, the description of the alleged infraction does not correspond with the video evidence presented. Additionally, the behavior referral submitted does not align with the infraction listed in the notice or supported by the video evidence. I request that this process be conducted fairly and that my child's rights are fully protected. Thank you.\"**\n\nWould you like help with anything else for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5074",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Should the notice say my child has a right to present evidence and to cross examine witnesses?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5075",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, the notice should include information that your child has the right to present evidence and to question witnesses (cross-examine).  \n\nThese rights are important to ensure the process is fair.  \n\nIf the notice does not mention these rights, you can ask during the hearing to make sure your child is aware of them and can exercise these rights.  \n\nWould you like help with what to say to the school or how to request these rights?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5076",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Does the missing information constitute a violation of due process?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5077",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, missing information about your child's rights in the notice could be considered a violation of due process.  \n\nDue process means your child has the right to a fair and proper hearing, including being informed of their rights and having a chance to participate.  \n\nIf the notice does not include all the necessary information, it might affect the fairness of the process.  \n\nWould you like help with what steps to take if you believe due process was not followed?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5078",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If the principal provides video from the infraction, does that mean they have first hand knowledge?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5079",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Providing video evidence does not automatically mean the principal has firsthand knowledge of what happened.  \n\nThe video shows what was recorded, but the principal might not have seen the incident directly. They could have received the video from someone else or collected it as part of an investigation.  \n\nWould you like help with questions to ask the principal about the video or how to clarify their knowledge of the incident?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5080",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5081",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some questions you can ask the principal about the video evidence:\n\n1. **\"Did you personally see the incident happen, or did you review this video later?\"**  \n2. **\"Who provided this video, and when was it recorded?\"**  \n3. **\"Are you able to confirm that this video shows exactly what happened?\"**  \n4. **\"Have you seen the entire video, or only a part of it?\"**  \n5. **\"Has the video been edited or changed in any way?\"**  \n\nAsking these questions helps you understand whether the principal has firsthand knowledge or is relying on evidence from others.  \n\nWould you like help with how to ask these questions during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5082",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5083",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are simple ways to ask those questions during the hearing:\n\n1. **\"Did you personally see the incident, or are you reviewing this video after the fact?\"**  \n2. **\"Who provided this video, and when was it recorded?\"**  \n3. **\"Can you confirm that this video accurately shows what happened?\"**  \n4. **\"Have you seen the entire video, or just a part of it?\"**  \n5. **\"Has the video been edited or altered in any way?\"**  \n\nAsking these questions clearly and politely can help you understand the source and reliability of the video evidence.  \n\nWould you like help with anything else for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5084",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Opening statement",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5085",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Certainly! Here's a more formal and clear opening statement you can use during the hearing:\n\n---\n\n**\"Good [morning\/afternoon], my name is [Your Name], and I am here to advocate on behalf of my child. I would like to note that the notice provided does not fully outline all of my child's rights. Additionally, the description of the alleged infraction does not match the video evidence presented, nor does the behavior referral align with the infraction listed in the notice or supported by the video. I respectfully request that this process be conducted fairly, ensuring my child's rights are protected. Thank you.\"**\n\nWould you like help customizing this further or preparing for other parts of the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5086",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "More formal to include being provided the opportunity to speak",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5087",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Certainly! Here's a more formal version of your opening statement, including the request for an opportunity to speak:\n\n---\n\n**\"Good [morning\/afternoon], my name is [Your Name], and I am here to advocate on behalf of my child. I respectfully note that the notice provided does not fully outline all of my child's rights, including the opportunity to present evidence and to be heard. Furthermore, the description of the alleged infraction does not match the video evidence presented, nor does the behavior referral align with the infraction listed in the notice or supported by the video. I request that this process be conducted fairly and that my child's rights to be heard and to present evidence are fully upheld. Thank you.\"**\n\nWould you like help with anything else for your hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5088",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "What law or policy dictates what should be in the notice?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5089",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "In Georgia, school discipline procedures are guided by state laws and district policies.  \n\nSpecifically, the **Georgia Department of Education (GaDOE)** has policies that require notices to include certain information, like the reason for the discipline and the rights of the student.  \n\nThe notice should inform parents and students about their right to a hearing, present evidence, and question witnesses.  \n\nWould you like me to help you find the specific district policy or the Georgia Department of Education's guidelines?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5090",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5091",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "You can find the Georgia Department of Education’s policies on student discipline and notices in their **Code of Conduct** and related regulations. These policies generally require that students and parents be given written notice of disciplinary actions, including the reasons and rights to a hearing.\n\nFor specific district policies, it’s best to check with your local school district’s student handbook or discipline policy, which should align with state laws.\n\nWould you like me to help you locate the district’s discipline policies or provide links to the Georgia Department of Education’s guidelines?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5092",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "What does the Georgia tribunal act say about notices?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5093",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "The Georgia Tribunal Act, which guides school discipline hearings, states that notices must include certain information to ensure fairness.  \n\nSpecifically, the notice should inform the student and parent of the reason for the disciplinary action and the right to a hearing. It should also provide details about the time, place, and nature of the hearing, and the rights of the student, including the right to present evidence and question witnesses.\n\nThis helps make sure the process is fair and that the student understands what they are being accused of and their rights during the hearing.\n\nWould you like me to help you find the exact language from the Georgia Tribunal Act or related resources?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5094",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "If I raise valid concerns about the notice being improper, can the hearing officer still proceed?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5095",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If you raise valid concerns about the notice being improper, the hearing officer should consider your concerns.  \n\nThey might pause the hearing to review the notice or give the school a chance to correct or clarify it.  \n\nIn some cases, if the notice is seriously flawed, the hearing could be delayed or even dismissed to ensure fairness.  \n\nWould you like help with what to say if you raise these concerns during the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5096",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5097",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here’s a simple way to raise your concern during the hearing:\n\n**\"I would like to raise a concern that the notice provided does not fully explain my child's rights or the details of the alleged infraction. I believe this affects the fairness of the process. I ask that the notice be reviewed and corrected before we proceed.\"**\n\nYou can say this calmly and clearly. It’s important to express your concern about fairness and ensure the process follows the rules.  \n\nWould you like help with what to say if the hearing officer responds or if you want to request a delay?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5098",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5099",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the hearing officer responds or if you want to request a delay, you can say:\n\n**\"I respectfully request that the hearing be paused or delayed until the notice is reviewed and corrected, to ensure my child's rights are protected and that the process is fair.\"**\n\nThis politely asks for a pause so the issue can be addressed.  \n\nWould you like help with how to follow up if they agree or if they refuse?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5100",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5101",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If they agree to pause or delay the hearing, you can respond with:\n\n**\"Thank you. I appreciate your understanding and look forward to resuming the hearing once the notice is clarified.\"**\n\nIf they refuse or do not agree, you can say:\n\n**\"I understand, but I still believe it’s important to ensure the notice is proper and that my child's rights are protected. I respectfully request that the hearing be delayed or that the notice be reviewed.\"**\n\nWould you like help with what to say next or how to prepare for the next steps?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5102",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "How do I ask for dismissal",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5103",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "To ask for a dismissal during the hearing, you can say something like:\n\n**\"Given the issues with the notice and the concerns I’ve raised, I respectfully request that this case be dismissed so that proper procedures can be followed.\"**\n\nOr more simply:\n\n**\"I believe the process has not been proper, and I respectfully ask that this case be dismissed.\"**\n\nIt’s best to explain briefly why you think the case should be dismissed, such as incomplete notice or unfair procedures.  \n\nWould you like help with what to say if the hearing officer asks why you’re requesting dismissal?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5104",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yea",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5105",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the hearing officer asks why you are requesting dismissal, you can say:\n\n**\"Because the notice did not fully inform us of my child's rights and the details of the infraction, and because I believe the process has not been fair, I believe the case should be dismissed so that these issues can be properly addressed.\"**\n\nThis explains your reason clearly and politely.  \n\nWould you like help with any other statements or questions to prepare for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5106",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can they delay if I don't agree?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5107",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If you request a delay and the hearing officer does not agree, they might proceed without delaying.  \n\nHowever, you can still express your concern and ask again politely.  \n\nYou might say:  \n**\"I understand you want to proceed, but I strongly believe this process is unfair without proper notice. I respectfully ask for a delay to ensure my child's rights are protected.\"**  \n\nIf they refuse, you can note your concern and consider whether to continue or ask for legal help.  \n\nWould you like guidance on what to do if they refuse or how to document your concerns?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5108",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5109",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If the hearing officer refuses to delay despite your concerns, here’s what you can do:\n\n- **Politely note your objection**:  \n*\"I respectfully object to proceeding without a delay, as I believe the process is unfair and my child's rights are at risk.\"*\n\n- **Ask for a record**:  \n*\"Please note that I objected to proceeding without a delay for the record.\"*  \n\n- **Request a written record or decision**:  \n*\"Can I get a written record of today’s hearing and the reasons for proceeding?\"*  \n\n- **Consider seeking legal advice**:  \nIf the process seems unfair, you might want to consult an attorney or advocate for further help.  \n\nWould you like information on how to find legal or advocacy support?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5110",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can I refuse a delay if the school requests it?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5111",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, you can choose whether to agree or refuse a delay if the school requests it.  \n\nIf you believe the process should move forward, you can politely say you prefer to proceed without delay.  \n\nFor example:  \n*\"I understand your request, but I believe it’s best to proceed now to resolve this matter.\"*  \n\nIf you want more time to prepare or review, you can also ask for a delay.  \n\nWould you like help with what to say if you decide to refuse or accept the delay?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5112",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Refuse",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5113",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "If you decide to refuse a delay, you can say:\n\n**\"Thank you for your suggestion, but I respectfully choose to proceed now. I believe it’s important to address this matter without further delay.\"**\n\nThis shows you’re confident in your decision and want to move forward.  \n\nWould you like help with anything else for the hearing?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5114",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Should my child have been school work during his suspension?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5115",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "During suspension, the school is usually required to provide educational work or assignments to help the child keep up with their studies.  \n\nThis is part of ensuring the child's right to an education and to fairness.  \n\nIf your child was not given work during suspension, you can ask the school about it.  \n\nWould you like help with what to say to the school or how to request educational materials during suspension?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5116",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Can I raise that as a concern during the tribunal?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5117",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Yes, you can raise that as a concern during the tribunal.  \n\nYou can ask questions like:  \n- **\"Was my child provided with schoolwork or assignments during the suspension?\"**  \n- **\"Why was my child not given educational work while suspended?\"**  \n- **\"Is my child's right to education being protected during this suspension?\"**  \n\nBringing this up helps ensure the process is fair and that your child's educational rights are respected.  \n\nWould you like help with how to phrase these questions or what to say?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5118",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5119",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "Here are some simple ways to ask those questions during the tribunal:\n\n- **\"Was my child provided with any schoolwork or assignments during the suspension?\"**  \n- **\"Can you explain why my child was not given educational work while suspended?\"**  \n- **\"How does the school ensure my child's right to education is protected during this suspension?\"**  \n\nYou can ask these clearly and politely to get information about the school's actions.  \n\nWould you like help preparing additional questions or statements about your child's education rights?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5120",
+                    "conversation_id": "389",
+                    "role": "user",
+                    "content": "How long does a tribunal last?",
+                    "created_at": "2025-11-07 18:55:47"
+                },
+                {
+                    "id": "5121",
+                    "conversation_id": "389",
+                    "role": "assistant",
+                    "content": "The length of a tribunal can vary.  \n\nUsually, it lasts about 30 minutes to a few hours, depending on how complex the case is and how many people are involved.  \n\nIf the case is simple, it might be shorter. If there are many witnesses or issues, it could take longer.  \n\nWould you like tips on how to prepare for the length of the tribunal or how to make sure it doesn’t take too long?",
+                    "created_at": "2025-11-07 18:55:47"
+                }
+            ]
+        },
+        {
+            "id": "388",
+            "session_id": "import_7be129199925975140813b19602f21e6",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-10 14:58:08",
+            "updated_at": "2025-11-10 14:58:59",
+            "message_count": "7",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4974",
+                    "conversation_id": "388",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-10 14:58:08"
+                },
+                {
+                    "id": "4975",
+                    "conversation_id": "388",
+                    "role": "user",
+                    "content": "Can you review this letter for correctness and give me suggestions?",
+                    "created_at": "2025-11-10 14:58:08"
+                },
+                {
+                    "id": "4976",
+                    "conversation_id": "388",
+                    "role": "assistant",
+                    "content": "I understand you want help with a letter. While I can't review or give legal advice on documents, I can offer general guidance or help you understand how to communicate with the school about your concerns. \n\nIf you'd like, I can also connect you with Georgia Appleseed for more support. You can fill out our referral form here or call us at (678) 336-7242. Would you like me to do that?",
+                    "created_at": "2025-11-10 14:58:08"
+                },
+                {
+                    "id": "4977",
+                    "conversation_id": "388",
+                    "role": "user",
+                    "content": "Subject: MDR and Review of Incident Coding\nDear Dr. Bowling, Mr. Croffie, Mrs. Singleton, Mrs. Rogers, etc.,\nAs the parent of Owen Griffin, I am requesting that the school reconsider the coding of the incident on November 4, 2025. Currently, the incident is listed as “Violence Toward a Teacher.” After further research on this disciplinary code, (44) is typically reserved for intentional, targeted acts of violence, where a student chooses to attack a teacher (e.g., hitting, punching, kicking, or using an obj",
+                    "created_at": "2025-11-10 14:58:08"
+                },
+                {
+                    "id": "4978",
+                    "conversation_id": "388",
+                    "role": "assistant",
+                    "content": "Thank you for sharing your letter. I can't review or give legal advice on documents, but I can help you understand how to communicate with the school or connect you with support.\n\nIf you'd like, I can also help you find resources or support from Georgia Appleseed. You can fill out our referral form here or call us at (678) 336-7242. Would you like me to do that?",
+                    "created_at": "2025-11-10 14:58:08"
+                },
+                {
+                    "id": "4979",
+                    "conversation_id": "388",
+                    "role": "user",
+                    "content": "no just review the letter if possible",
+                    "created_at": "2025-11-10 14:58:08"
+                },
+                {
+                    "id": "4980",
+                    "conversation_id": "388",
+                    "role": "assistant",
+                    "content": "I understand you want your letter reviewed. I can't review or give legal advice on documents, but I can suggest some general tips:\n\n- Keep your request clear and polite.\n- State what you want the school to do.\n- Include specific details, like the date and incident.\n- Ask for a review or reconsideration.\n\nIf you'd like, I can help you understand how to make your request or guide you on what to include. \n\nWould you like me to connect you with Georgia Appleseed for more support? You can fill out our referral form here or call us at (678) 336-7242.",
+                    "created_at": "2025-11-10 14:58:08"
+                }
+            ]
+        },
+        {
+            "id": "387",
+            "session_id": "import_94792da143fc912d3a69bb2f228bf52a",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-13 14:14:23",
+            "updated_at": "2025-11-13 14:19:06",
+            "message_count": "9",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4965",
+                    "conversation_id": "387",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4966",
+                    "conversation_id": "387",
+                    "role": "user",
+                    "content": "I  working with a family that is having issues with the school regarding their female child and bullying, specifically being beaten up on the school bus and the school is doing nothing about it.",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4967",
+                    "conversation_id": "387",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. Bullying is serious, and every child has the right to feel safe at school. \n\nWould you like me to explain what steps the family can take next? Or do they need help understanding their rights and how to report the bullying? \n\nIf they want support or assistance, they can also fill out our referral form or call Georgia Appleseed at (678) 336-7242. Would you like me to provide more information about how to handle bullying or about school discipline?",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4968",
+                    "conversation_id": "387",
+                    "role": "user",
+                    "content": "I feel they need support and assistance on the legal side",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4969",
+                    "conversation_id": "387",
+                    "role": "assistant",
+                    "content": "I understand. For legal support and assistance with school discipline or bullying issues, the family can contact Georgia Appleseed directly. They can fill out our referral form at FAIRform.org or call us at (678) 336-7242. \n\nThis way, our team can connect them with the right resources and help them understand their options. \n\nWould you like me to help you with what they can do now or explain how the process works?",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4970",
+                    "conversation_id": "387",
+                    "role": "user",
+                    "content": "Please",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4971",
+                    "conversation_id": "387",
+                    "role": "assistant",
+                    "content": "Sure! Here's a simple step-by-step guide for what the family can do about bullying at school:\n\n1. **Report the bullying**: The family should tell the school about what happened. They can do this in writing or by speaking with the school principal or counselor. It's good to keep a record of what they report and when.\n\n2. **Request an investigation**: The school should look into the bullying report. They are responsible for keeping students safe.\n\n3. **Ask about a safety plan**: The family can ask the school to create a plan to keep the child safe, especially on the bus.\n\n4. **Know the child's rights**: If the bullying is serious, the school might need to hold a meeting called a tribunal or conduct a formal review.\n\n5. **Get help from professionals**: If the school does not act, or if they need legal help, the family can contact Georgia Appleseed for support.\n\nRemember, the family can fill out our referral form at FAIRform.org or call us at (678) 336-7242 for more help.\n\nWould you like me to send them a copy of a guide about school bullying and discipline?",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4972",
+                    "conversation_id": "387",
+                    "role": "user",
+                    "content": "Please send an copy to LGattman@albanycsb.org",
+                    "created_at": "2025-11-13 14:14:23"
+                },
+                {
+                    "id": "4973",
+                    "conversation_id": "387",
+                    "role": "assistant",
+                    "content": "I'm glad you're seeking support for the family. However, I can't send emails directly. \n\nBut I can tell you about the resources they can look at. They can visit our website at https:\/\/gaappleseed.org\/resources-search\/ to find guides about school bullying and discipline. \n\nIf they want personalized help, they can fill out our referral form at FAIRform.org or call us at (678) 336-7242. \n\nWould you like me to help you with the exact steps to share this information with them?",
+                    "created_at": "2025-11-13 14:14:23"
+                }
+            ]
+        },
+        {
+            "id": "386",
+            "session_id": "import_a77addee249e0ba46a61567ed4e5424e",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-13 15:43:48",
+            "updated_at": "2025-11-13 15:43:48",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4962",
+                    "conversation_id": "386",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-13 15:43:48"
+                },
+                {
+                    "id": "4963",
+                    "conversation_id": "386",
+                    "role": "user",
+                    "content": "I need to find an attorney. My 5 yr old granddaughter with ADHD and possible PTSD was closed in a closet\/hallway area in her Pre-K class as discipline for being disruptive. There was no working light in there so it wasThis violates the state seclusion and restraint policy.",
+                    "created_at": "2025-11-13 15:43:48"
+                },
+                {
+                    "id": "4964",
+                    "conversation_id": "386",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about what happened to your granddaughter. That sounds very upsetting. \n\nIf you’d like help or want to talk to someone at Georgia Appleseed, you can fill out our referral form here or call us at (678) 336-7242. We can help you understand your options and connect you with resources.\n\nWould you like me to share more about what you can do next?",
+                    "created_at": "2025-11-13 15:43:48"
+                }
+            ]
+        },
+        {
+            "id": "385",
+            "session_id": "import_b44ca718120ab3ecbc77c8cd5fe90a5c",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-13 19:03:15",
+            "updated_at": "2025-11-13 19:05:52",
+            "message_count": "11",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4951",
+                    "conversation_id": "385",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4952",
+                    "conversation_id": "385",
+                    "role": "user",
+                    "content": "Hi SeedMore",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4953",
+                    "conversation_id": "385",
+                    "role": "assistant",
+                    "content": "Hi! How can I support you today? Are you needing help with school discipline, student rights, or something else related to your child's education in Georgia?",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4954",
+                    "conversation_id": "385",
+                    "role": "user",
+                    "content": "I am just interested in learning more about your capabilities",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4955",
+                    "conversation_id": "385",
+                    "role": "assistant",
+                    "content": "Thank you for asking! I’m here to support parents and caregivers in Georgia. I can help you understand school discipline, student rights, special education, and family advocacy. \n\nI can also give you information about resources and guide you on what steps to take if you’re facing issues with your child's school. \n\nIf you have a specific question or concern, I’m happy to help. Would you like to learn about a particular topic?",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4956",
+                    "conversation_id": "385",
+                    "role": "user",
+                    "content": "Tell me more about school discipline in GA, and how HB 268 impacts this.",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4957",
+                    "conversation_id": "385",
+                    "role": "assistant",
+                    "content": "I understand you're interested in school discipline in Georgia and how HB 268 affects it. \n\nHB 268 is a law that limits certain school suspensions and expulsions, especially for younger students and for minor behaviors. It encourages schools to use other ways to handle discipline, like counseling or behavior plans, instead of suspending or expelling students for minor issues.\n\nThis law aims to keep students in school and avoid unnecessary removals from the classroom.\n\nIf you'd like, I can give you more details or explain how these rules might affect your child. Would you like me to do that?",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4958",
+                    "conversation_id": "385",
+                    "role": "user",
+                    "content": "Please give me more details",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4959",
+                    "conversation_id": "385",
+                    "role": "assistant",
+                    "content": "Sure! Here are some key points about HB 268 and school discipline in Georgia:\n\n- **Limits on suspensions and expulsions:** Schools can't suspend or expel students in pre-K through 3rd grade for minor behaviors, except in certain cases like violence or weapons.\n\n- **Use of alternative discipline:** Schools are encouraged to use other methods, like counseling, behavior plans, or restorative practices, instead of suspensions or expulsions.\n\n- **Notification and involvement:** Schools must involve parents or guardians when they are considering suspension or expulsion and explain the reasons.\n\n- **Focus on keeping students in school:** The law wants to reduce unnecessary removals so students stay in class and don’t fall behind.\n\nRemember, every school district might have its own rules within these laws. If your child faces discipline issues, you can ask the school about their specific policies.\n\nWould you like information about how to advocate for your child or what your rights are during discipline?",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4960",
+                    "conversation_id": "385",
+                    "role": "user",
+                    "content": "Thanks Seedmore. That was helpful. Ciao!",
+                    "created_at": "2025-11-13 19:03:15"
+                },
+                {
+                    "id": "4961",
+                    "conversation_id": "385",
+                    "role": "assistant",
+                    "content": "You're welcome! I'm glad I could help. If you ever need support or have questions in the future, feel free to reach out. Have a great day! Ciao!",
+                    "created_at": "2025-11-13 19:03:15"
+                }
+            ]
+        },
+        {
+            "id": "384",
+            "session_id": "import_d583052af052b35139e9e533c74bd15e",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-14 01:16:11",
+            "updated_at": "2025-11-14 01:16:51",
+            "message_count": "4",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4947",
+                    "conversation_id": "384",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-14 01:16:11"
+                },
+                {
+                    "id": "4948",
+                    "conversation_id": "384",
+                    "role": "user",
+                    "content": "My child has a 504 that is not being followed properly. He is failing and has been suspended 3 times and ISS 2 times",
+                    "created_at": "2025-11-14 01:16:11"
+                },
+                {
+                    "id": "4949",
+                    "conversation_id": "384",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. It sounds really difficult. \n\nA 504 plan is meant to help your child get the support they need at school. If it’s not being followed, the school might need to review or update the plan. \n\nSince your child has been suspended and placed in ISS (In-School Suspension) multiple times, the school may also need to do a manifestation determination review (MDR). This review checks if the behavior that led to suspension is related to your child's disability. \n\nWould you like me to explain how to request a review or what steps you can take next? Or, if you'd like, I can connect you with someone at Georgia Appleseed who can help you further.",
+                    "created_at": "2025-11-14 01:16:11"
+                },
+                {
+                    "id": "4950",
+                    "conversation_id": "384",
+                    "role": "user",
+                    "content": "How quickly can someone at Georgia Appleseed contact me?",
+                    "created_at": "2025-11-14 01:16:11"
+                }
+            ]
+        },
+        {
+            "id": "383",
+            "session_id": "import_0e7bba5ec1d19a5017a7f0663145d13a",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-17 14:46:22",
+            "updated_at": "2025-11-17 15:05:14",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4942",
+                    "conversation_id": "383",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-17 14:46:22"
+                },
+                {
+                    "id": "4943",
+                    "conversation_id": "383",
+                    "role": "user",
+                    "content": "help",
+                    "created_at": "2025-11-17 14:46:22"
+                },
+                {
+                    "id": "4944",
+                    "conversation_id": "383",
+                    "role": "assistant",
+                    "content": "I'm here to support you. Can you tell me more about what’s going on? Are you dealing with a school issue, discipline, or something else?",
+                    "created_at": "2025-11-17 14:46:22"
+                },
+                {
+                    "id": "4945",
+                    "conversation_id": "383",
+                    "role": "user",
+                    "content": "school issue",
+                    "created_at": "2025-11-17 14:46:22"
+                },
+                {
+                    "id": "4946",
+                    "conversation_id": "383",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. Can you tell me more about the school issue? For example, is it about a suspension, a hearing, or something related to your child's education?",
+                    "created_at": "2025-11-17 14:46:22"
+                }
+            ]
+        },
+        {
+            "id": "382",
+            "session_id": "import_c6beabd8b974622e465d4cbcf523e556",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-17 21:42:44",
+            "updated_at": "2025-11-17 21:44:08",
+            "message_count": "7",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4935",
+                    "conversation_id": "382",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-17 21:42:44"
+                },
+                {
+                    "id": "4936",
+                    "conversation_id": "382",
+                    "role": "user",
+                    "content": "My son now faces bus suspension and he does have a 504 plan in school and is currently reading under kindergarten level and is felling grades I don't know why he was taking off a IEP I'm not under and we are also facing trucey charges",
+                    "created_at": "2025-11-17 21:42:44"
+                },
+                {
+                    "id": "4937",
+                    "conversation_id": "382",
+                    "role": "assistant",
+                    "content": "I'm sorry you're going through this. It sounds like you're worried about your son's suspension and his special education support. \n\nSince your son has a 504 plan, the school still has to follow certain rules when disciplining him, like doing a manifestation determination review if his suspension is long or a change of placement. \n\nWould you like me to explain more about what a 504 plan is, or how the school should handle discipline for your son? Or do you want help with the truancy charges?",
+                    "created_at": "2025-11-17 21:42:44"
+                },
+                {
+                    "id": "4938",
+                    "conversation_id": "382",
+                    "role": "user",
+                    "content": "I'm needing help with an attorney",
+                    "created_at": "2025-11-17 21:42:44"
+                },
+                {
+                    "id": "4939",
+                    "conversation_id": "382",
+                    "role": "assistant",
+                    "content": "I understand. If you’d like help or want to talk to someone at Georgia Appleseed, you can fill out our referral form here or call us at (678) 336-7242. We can connect you with an attorney who understands school discipline and special education laws in Georgia. \n\nWould you like me to send you the link to the referral form?",
+                    "created_at": "2025-11-17 21:42:44"
+                },
+                {
+                    "id": "4940",
+                    "conversation_id": "382",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-17 21:42:44"
+                },
+                {
+                    "id": "4941",
+                    "conversation_id": "382",
+                    "role": "assistant",
+                    "content": "Great! You can fill out the referral form at FAIRform.org. This form helps us connect families with the right support. \n\nIf you need further help or have questions, you can also call us at (678) 336-7242 or email info@gaappleseed.org. \n\nWould you like me to help with anything else?",
+                    "created_at": "2025-11-17 21:42:44"
+                }
+            ]
+        },
+        {
+            "id": "381",
+            "session_id": "import_24078eb1270db463f788f1a988ff253f",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-18 17:35:58",
+            "updated_at": "2025-11-18 17:35:58",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4932",
+                    "conversation_id": "381",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-18 17:35:58"
+                },
+                {
+                    "id": "4933",
+                    "conversation_id": "381",
+                    "role": "user",
+                    "content": "Advocate for special education",
+                    "created_at": "2025-11-18 17:35:58"
+                },
+                {
+                    "id": "4934",
+                    "conversation_id": "381",
+                    "role": "assistant",
+                    "content": "I’m glad you want to advocate for your child’s special education. \n\nHere’s a simple step-by-step to get started:\n1. Know your child's rights under special education law.\n2. Make sure your child has an IEP (Individualized Education Program) if needed.\n3. Communicate with your child's school about your concerns.\n4. Request an IEP meeting if you think your child needs more support.\n5. Keep records of all conversations and documents.\n\nIf you want more detailed help or support, you can fill out our referral form here or call us at (678) 336-7242. \n\nWould you like me to give you more information about your child's rights or how to prepare for a meeting?",
+                    "created_at": "2025-11-18 17:35:58"
+                }
+            ]
+        },
+        {
+            "id": "380",
+            "session_id": "import_93ad7756af7f51b6bd2c66254b2b0599",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-18 20:56:21",
+            "updated_at": "2025-11-18 21:17:34",
+            "message_count": "29",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4917",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "It’s understandable that you want your child to be safe and supported during trips and outside activities. \n\nYou can ask the school to include a chaperone or support person in your child's 504 plan. Schools are supposed to provide accommodations that help your child succeed and stay safe. \n\nYou might consider telling the school, “I’d like us to consider getting a chaperone or support person for all field trips and outside school functions, as part of my child's 504 plan.” \n\nWould you like help with how to make this request or what to say?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4931",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "To protect your rights, here are some simple steps:\n\n1. **Know your rights**: You have the right to ask for accommodations that keep your child safe and help him succeed. You don’t have to sign anything you’re not comfortable with.\n\n2. **Request a written plan**: Make sure any agreements or plans are in writing and clearly say what supports your child will get.\n\n3. **Attend meetings**: Be involved in all meetings about your child's support plan. You can bring someone with you for support if you want.\n\n4. **Ask questions**: If you don’t understand something, ask for an explanation. You can also ask for copies of all documents.\n\n5. **Get help if needed**: If you feel your rights are not being respected, you can contact Georgia Appleseed for support.\n\nWould you like me to help you with specific words to say to the school or tell you how to get more help?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4930",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Protect my rights",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4929",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "It’s understandable to feel cautious if you don’t trust the school. Remember, a 504 plan and an IEP are different. If you only want a 504 plan, you don’t have to sign an IEP unless you believe your child needs special education services.\n\nYou can tell the school, “I want to stick with the 504 plan and do not want to sign an IEP right now. I am still concerned about my child's safety and want to make sure his needs are met.”\n\nIf you’re unsure or want more support, you can also contact Georgia Appleseed for help. They can guide you through your options.\n\nWould you like me to help you with what to say to the school or how to protect your rights?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4928",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "School want me to sign an IEP but i dont trust the school",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4927",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "Great! Here are some supports and accommodations you might consider asking for in your child's 504 plan to help with field trips and outside activities:\n\n1. **A dedicated support person or aide** who stays with your child during trips.\n2. **Consistent chaperone assignments** so your child has a familiar person.\n3. **A safety plan** that includes strategies to prevent eloping.\n4. **Visual or social stories** to prepare your child for trips.\n5. **Frequent check-ins** with the support person during the trip.\n6. **A signal or cue** your child understands if he needs help or feels unsafe.\n7. **A plan for emergency situations** if your child runs away or needs immediate help.\n\nWould you like help drafting a specific request for any of these supports?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4926",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4925",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "Certainly! Here's a more detailed statement you can use during the hearing:\n\n---\n\n**\"Thank you for the options provided. I am concerned because my child tends to elope, and I worry that the current suggestions might not be enough to keep him safe during trips. Having a consistent, dedicated chaperone or support person with him at all times would help prevent him from running away and make him feel more secure. I want to work together to find the best support for my child's safety and well-being during all outside activities.\"**\n\n---\n\nWould you like me to help you prepare a list of other supports or accommodations you can ask for?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4924",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4923",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "Here’s a simple way to explain your concerns during the hearing:\n\n**You can say:**  \n“I appreciate the school’s suggestions, but I am worried about my child's safety. Since he tends to elope, I believe he needs a consistent support person or chaperone with him at all times during trips. The options given might not prevent him from running away or help him feel safe. I want to work together to find the best way to support him and keep him safe.”\n\nWould you like me to help you craft a more detailed statement or suggest other ideas?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4922",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4921",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "It sounds like the school has offered some options, but you’re concerned about whether they will keep your son safe, especially since he tends to elope. \n\nYou can share your concerns during the hearing and explain why these options might not be enough for your child's safety and well-being. \n\nYou might say something like, “I appreciate the suggestions, but I am worried that these options do not fully support my child's safety during trips. I want to make sure he has the right support to prevent him from eloping and to feel safe and comfortable.”\n\nWould you like help with how to explain your concerns or suggest what you think would help your child better?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4920",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "The school gave me three recommendations for my son on fieldtrips. 1. My sister acts in the capacity of a chaperone with a group of 4 students including my son who elopes. \n2. My sister could drive herself to the destination meet my son there chaperone him put him back on the bus which causes him anxiety.   \n3. My son would be in the teachers group of 4 students. But my son elopes",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4919",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear that your request was denied. Asking for a hearing is a good step to discuss your concerns and try to get the support your child needs.\n\nDuring the hearing, you can explain why having a chaperone is important for your child's safety and success. You can also ask the hearing officer to consider your request again.\n\nWould you like me to help you prepare what to say at the hearing or give you tips on how to explain your request?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4918",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "They denied my request already and so i requested a hearing",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4903",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4916",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "I am trying to have a 1 on 1 chaperone for all feildtrips and outside school functions to my childs 504 plan is that possible",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4915",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "During a 504 hearing, you'll meet with a hearing officer or panel. They will listen to both sides—yours and the school’s.\n\nHere's what you can expect:\n\n1. **Introduction**: The hearing officer explains the process.\n2. **Your presentation**: You can share your concerns and what you want for your child.\n3. **School's presentation**: The school will share their side.\n4. **Witness testimony**: If you or the school have witnesses, they will testify.\n5. **Questions**: The hearing officer may ask questions to understand better.\n6. **Decision**: After hearing all sides, the panel will decide what should happen next.\n\nThe hearing is a way to make sure your child's needs are considered fairly.\n\nWould you like me to give you tips on how to prepare or what questions to ask?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4914",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "What can i expect during the hearing",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4913",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "Here’s a simple sample email you can send to the school to request witnesses for your child's 504 hearing:\n\n---\n\n**Subject:** Request to Invite Witnesses for 504 Hearing\n\nDear [School Contact Name],\n\nI am writing to request that the following people be invited to testify at my child's upcoming 504 hearing:  \n- [Name], [relation to your child, e.g., teacher, therapist]  \n- [Name], [relation]  \n\nThese witnesses have important information about my child's needs and situation. Their testimony will help us understand how to best support my child.\n\nThank you for your help.\n\nSincerely,  \n[Your Name]  \n[Your Contact Information]\n\n---\n\nWould you like help with anything else?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4912",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Rmail",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4911",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "Sure! Here's a simple way to ask the school to invite witnesses:\n\nYou can write or say:\n  \n*\"I would like to request that [name of person] be invited to testify at the hearing. They have information about my child's needs and situation.\"*\n\nOr, if you're writing a letter, you could say:\n\n*\"Please invite the following witnesses to the hearing: [list names and their relation to your child, like teachers, therapists, or other caregivers]. Their testimony will help us understand my child's needs.\"*\n\nWould you like me to help you with a sample letter or email to send to the school?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4910",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4909",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "To summon witnesses for a 504 hearing, you or the school can request their presence. \n\nYou can ask the school to invite people who have information about your child's needs or situation. If you want certain people to testify, you should tell the school ahead of time. \n\nSometimes, you or the school can also request a witness list from the hearing officer. \n\nWould you like me to explain how to request witnesses or give you a sample letter?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4908",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "How do you summon witnesses",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4907",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "I understand that preparing for a hearing can feel overwhelming. I can help explain what you can do to get ready.\n\nHere are some simple steps:\n\n1. **Gather your documents**: Find any notices, your child's 504 plan, and related paperwork.\n2. **Write down your concerns**: Make a list of what you want to discuss or ask about.\n3. **Learn about your child's rights**: Know that your child is entitled to a fair process.\n4. **Ask about the hearing process**: Find out when and where it is, and who will be there.\n\nWould you like me to give you more detailed tips on how to prepare? Or do you want to know what to expect during the hearing?",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4906",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "Perparing for it",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4905",
+                    "conversation_id": "380",
+                    "role": "assistant",
+                    "content": "It sounds like you have a 504 impartial hearing. That’s an important step to understand your child's rights and the process. \n\nWould you like me to explain what a 504 impartial hearing is? Or do you need help preparing for it? Please tell me more about what happened.",
+                    "created_at": "2025-11-18 20:56:21"
+                },
+                {
+                    "id": "4904",
+                    "conversation_id": "380",
+                    "role": "user",
+                    "content": "I have a 504 impartial hearin",
+                    "created_at": "2025-11-18 20:56:21"
+                }
+            ]
+        },
+        {
+            "id": "379",
+            "session_id": "import_91ac845ecf844f2074524a9a72a2373b",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-19 18:08:46",
+            "updated_at": "2025-11-19 18:10:37",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4898",
+                    "conversation_id": "379",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-19 18:08:46"
+                },
+                {
+                    "id": "4899",
+                    "conversation_id": "379",
+                    "role": "user",
+                    "content": "My son is in the 2nd grade he has been suspended 4 times this school year totalling 8 days. The school has mentioned tribunal.  I verbally requested an IEP or 504 for my son  but still haven't received it.  My son has ADHD and ODD and he is medicated and takes  his medication as prescribed.  Which plan should I request 504 or IEP and how?",
+                    "created_at": "2025-11-19 18:08:46"
+                },
+                {
+                    "id": "4900",
+                    "conversation_id": "379",
+                    "role": "assistant",
+                    "content": "Thank you for sharing your situation. It sounds like you're concerned about your son's discipline and his needs related to ADHD and ODD. \n\nSince your son has ADHD and ODD, and he is medicated, he may qualify for a 504 plan, which helps provide support for students with disabilities like ADHD. An IEP is usually for students who need special education services and have more significant learning or developmental needs.\n\nYou might consider requesting a 504 plan because it can give your son accommodations at school to help him succeed. \n\nHere are some steps you can take:\n1. Write a letter or request in person to the school asking for a 504 plan for your son.\n2. Mention his ADHD and ODD, and explain how these affect his behavior and learning.\n3. Ask for a meeting to discuss his needs and whether a 504 plan is appropriate.\n\nSince you mentioned you haven't received the plan yet, you can also ask when it will be scheduled and request a copy once it’s created.\n\nWould you like me to explain more about the difference between a 504 plan and an IEP? Or do you want help with how to request the plan from the school?",
+                    "created_at": "2025-11-19 18:08:46"
+                },
+                {
+                    "id": "4901",
+                    "conversation_id": "379",
+                    "role": "user",
+                    "content": "Help me know the difference and how to request",
+                    "created_at": "2025-11-19 18:08:46"
+                },
+                {
+                    "id": "4902",
+                    "conversation_id": "379",
+                    "role": "assistant",
+                    "content": "Sure! Here's a simple way to understand the difference:\n\n- **504 Plan:** This is for students with disabilities like ADHD. It helps the student get support and accommodations in the regular classroom. It’s easier to get and doesn’t involve a full evaluation or special services.\n\n- **IEP (Individualized Education Program):** This is for students who need special education services. It’s more detailed and is for students with more significant learning or developmental needs. It involves a full evaluation and a team meeting.\n\nSince your son has ADHD and ODD, and you’re mainly looking for support at school, a **504 plan** may be the right choice. But if his needs are more severe and require special instruction, an **IEP** could be considered.\n\n**How to request a 504 plan:**\n1. Write a letter or talk to the school’s principal or counselor.\n2. Say you want a 504 plan for your son because of his ADHD and ODD.\n3. Explain how these conditions affect his behavior and learning.\n4. Ask for a meeting to discuss his needs and the plan.\n\nYou can also ask for a copy of the plan once it’s made.\n\nWould you like me to help you find a sample letter or tell you what to say during the meeting?",
+                    "created_at": "2025-11-19 18:08:46"
+                }
+            ]
+        },
+        {
+            "id": "377",
+            "session_id": "import_a9b2944db078fcf41981bd119372ddbb",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-20 19:21:54",
+            "updated_at": "2025-11-20 19:22:29",
+            "message_count": "7",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4876",
+                    "conversation_id": "377",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-20 19:21:54"
+                },
+                {
+                    "id": "4877",
+                    "conversation_id": "377",
+                    "role": "user",
+                    "content": "my child just got suspended from school",
+                    "created_at": "2025-11-20 19:21:54"
+                },
+                {
+                    "id": "4878",
+                    "conversation_id": "377",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear that. I understand this must be difficult. \n\nCan you tell me more about what happened? For example, what did the school say about the suspension? Do you know how long your child is suspended? \n\nIf you'd like, I can also help you understand what your child's rights are and what steps you can take next. Would you like me to explain the suspension process or give you resources for support?",
+                    "created_at": "2025-11-20 19:21:54"
+                },
+                {
+                    "id": "4879",
+                    "conversation_id": "377",
+                    "role": "user",
+                    "content": "he got into a fight I don't know what to do",
+                    "created_at": "2025-11-20 19:21:54"
+                },
+                {
+                    "id": "4880",
+                    "conversation_id": "377",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. Fighting can be serious, and it's understandable to feel worried. \n\nFirst, check if your child is okay and if the school has told you anything about the fight or the suspension. Did the school give you a written notice or any information about what will happen next? \n\nIt might help to know if your child has an IEP or 504 plan, which can affect how the school handles discipline. \n\nWould you like me to explain what happens during suspensions or how to support your child through this? Or do you want information about your child's rights in this situation?",
+                    "created_at": "2025-11-20 19:21:54"
+                },
+                {
+                    "id": "4881",
+                    "conversation_id": "377",
+                    "role": "user",
+                    "content": "They said that he will be out for 14 days",
+                    "created_at": "2025-11-20 19:21:54"
+                },
+                {
+                    "id": "4882",
+                    "conversation_id": "377",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. A 14-day suspension is a serious matter. \n\nDuring a suspension, your child cannot go to school, but they still have rights. For example, if your child has an IEP or 504 plan, the school must follow special rules, like holding a hearing if the suspension is long or if it’s a disciplinary change of placement. \n\nWould you like me to explain what you can do next? Or do you want information about how to support your child during this time?",
+                    "created_at": "2025-11-20 19:21:54"
+                }
+            ]
+        },
+        {
+            "id": "376",
+            "session_id": "import_8796a1dccea484237cafa188fe118c84",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-23 14:57:47",
+            "updated_at": "2025-11-23 14:58:31",
+            "message_count": "9",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4867",
+                    "conversation_id": "376",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4868",
+                    "conversation_id": "376",
+                    "role": "user",
+                    "content": "Hi when were you first implemented on this website",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4869",
+                    "conversation_id": "376",
+                    "role": "assistant",
+                    "content": "I'm here to help with questions about school, student rights, discipline, special education, and family advocacy in Georgia. If you have any questions about those topics, please let me know!",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4870",
+                    "conversation_id": "376",
+                    "role": "user",
+                    "content": "my child is in detention",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4871",
+                    "conversation_id": "376",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear that. If your child is in detention and you're concerned about their rights or what happens next, I can help you understand the process and what steps you might take. \n\nWould you like information about how to support your child or how to get help from someone who knows the laws? Or do you want to talk about your options?",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4872",
+                    "conversation_id": "376",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4873",
+                    "conversation_id": "376",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. Here are some steps you can consider:\n\n1. **Find out what happened:** Get details from the school or detention center about why your child is there.\n2. **Check if your child has a special plan:** If your child has an IEP or 504 plan, the school must follow special rules.  \n3. **Request a meeting:** You can ask for a meeting with school staff or a legal advocate to discuss your child's rights and next steps.\n4. **Learn about your rights:** You have rights to support and fair treatment. \n\nWould you like me to explain more about how to request a meeting or about your child's rights? Or do you want to know how to connect with someone who can help?",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4874",
+                    "conversation_id": "376",
+                    "role": "user",
+                    "content": "what is 504 plan?",
+                    "created_at": "2025-11-23 14:57:47"
+                },
+                {
+                    "id": "4875",
+                    "conversation_id": "376",
+                    "role": "assistant",
+                    "content": "A 504 plan is a plan that helps support a student who has a disability or health condition. It makes sure they get the accommodations they need to do well in school.  \n\nFor example, a 504 plan might include things like extra time on tests, a quiet place to take tests, or help with medication.  \n\nIf your child has a 504 plan, the school must follow special rules to protect their rights, especially if they are disciplined or face other challenges.  \n\nWould you like to know how a 504 plan might help your child in detention or what to do if you think it’s not being followed?",
+                    "created_at": "2025-11-23 14:57:47"
+                }
+            ]
+        },
+        {
+            "id": "375",
+            "session_id": "import_8e8e0a15fdf8526fe37679c1f4d12f56",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-25 14:59:05",
+            "updated_at": "2025-11-25 14:59:45",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4862",
+                    "conversation_id": "375",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-25 14:59:05"
+                },
+                {
+                    "id": "4863",
+                    "conversation_id": "375",
+                    "role": "user",
+                    "content": "My son has adhd and autism and is struggling in his current learning environment. He is in gifted classes, but is falling behind and is often punished for being off-task or disruptive. He has a 504 plan but that isn't helping. How do we get someone to help us navigate the school system so he thrives again?",
+                    "created_at": "2025-11-25 14:59:05"
+                },
+                {
+                    "id": "4864",
+                    "conversation_id": "375",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear your son is having a hard time. It’s important that he gets the support he needs to do well in school. \n\nSince your son has a 504 plan and is struggling, you might want to talk with the school about his needs. You can also ask for a meeting to review his plan and see if it needs to be changed or improved. \n\nIf you want help or need someone to guide you through this process, you can fill out our referral form or call Georgia Appleseed at (678) 336-7242. We can connect you with someone who understands school rules and student rights in Georgia. \n\nWould you like me to explain how the 504 plan works or how to ask for a review?",
+                    "created_at": "2025-11-25 14:59:05"
+                },
+                {
+                    "id": "4865",
+                    "conversation_id": "375",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-11-25 14:59:05"
+                },
+                {
+                    "id": "4866",
+                    "conversation_id": "375",
+                    "role": "assistant",
+                    "content": "Great! A 504 plan is a plan that helps students with disabilities get accommodations at school. It is designed to give them support so they can learn and participate fully. \n\nSince your son has a 504 plan but isn't getting the help he needs, you can ask the school to review and update it. You can do this by requesting a meeting with school staff, like the principal, counselor, or special education staff. \n\nHere are some steps you can take:\n1. Write a letter or call the school to ask for a 504 plan review.\n2. During the review, share what you see at home and school about how your son is doing.\n3. Ask the school to consider new or different accommodations that can help him stay on task and behave better.\n\nIf you'd like help with this process or want someone to support you, you can fill out our referral form or call us at (678) 336-7242. We can help you understand your rights and what to ask for.\n\nWould you like more ideas on what to ask for in the review?",
+                    "created_at": "2025-11-25 14:59:05"
+                }
+            ]
+        },
+        {
+            "id": "374",
+            "session_id": "import_d385c40e2e01005e3d926ec9a4633fbf",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-25 18:04:29",
+            "updated_at": "2025-11-25 18:04:29",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4859",
+                    "conversation_id": "374",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-25 18:04:29"
+                },
+                {
+                    "id": "4860",
+                    "conversation_id": "374",
+                    "role": "user",
+                    "content": "Hi,\n\nI am local and provide service in Atlanta. And work for others in the community. I was hoping I could come by and offer a complimentary cleaning bid? I can also do so over email.\n\nThank you in advance for your response.\n\nWith best,\n\nTracey Skinner\nBusiness Development Rep\nCrestpoint Cleaning Services\ntracey@crestpointcleaningservices.com\n\nRespond with stop to optout.",
+                    "created_at": "2025-11-25 18:04:29"
+                },
+                {
+                    "id": "4861",
+                    "conversation_id": "374",
+                    "role": "assistant",
+                    "content": "Thank you for reaching out, Tracey. I’m here to help with questions about school, student rights, or family advocacy in Georgia. If you need support or resources related to education, discipline, or special education, please let me know. \n\nIf you’d like to opt out of messages, just reply with \"stop.\"",
+                    "created_at": "2025-11-25 18:04:29"
+                }
+            ]
+        },
+        {
+            "id": "373",
+            "session_id": "import_aff178dfaa88f07d718aae0d613dec8d",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-26 14:52:29",
+            "updated_at": "2025-11-26 14:52:29",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4856",
+                    "conversation_id": "373",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-26 14:52:29"
+                },
+                {
+                    "id": "4857",
+                    "conversation_id": "373",
+                    "role": "user",
+                    "content": "I am looking for advocacy for a child on my case load in wraparound services",
+                    "created_at": "2025-11-26 14:52:29"
+                },
+                {
+                    "id": "4858",
+                    "conversation_id": "373",
+                    "role": "assistant",
+                    "content": "Thank you for reaching out. I understand you want advocacy help for a child in wraparound services. \n\nGeorgia Appleseed offers support and resources for families and advocates. You might consider filling out our referral form at FAIRform.org or calling us at (678) 336-7242. This way, we can connect you with someone who can help with advocacy, school discipline, or related issues.\n\nWould you like me to explain how we can assist with advocacy or give you more information about wraparound services?",
+                    "created_at": "2025-11-26 14:52:29"
+                }
+            ]
+        },
+        {
+            "id": "372",
+            "session_id": "import_6f7ec9f7aa44a900c66ebe0fb2d690f9",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-11-27 20:43:38",
+            "updated_at": "2025-11-27 20:43:38",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4853",
+                    "conversation_id": "372",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-11-27 20:43:38"
+                },
+                {
+                    "id": "4854",
+                    "conversation_id": "372",
+                    "role": "user",
+                    "content": "I need help with a child custody issue",
+                    "created_at": "2025-11-27 20:43:38"
+                },
+                {
+                    "id": "4855",
+                    "conversation_id": "372",
+                    "role": "assistant",
+                    "content": "I understand you're dealing with a custody issue. My focus is on school and family support related to education in Georgia. For custody or family law matters, I recommend talking to a family lawyer or visiting the Georgia Legal Aid website for help. \n\nIf you have questions about your child's school or rights at school, I can help with that. Would you like information about school discipline, special education, or student rights?",
+                    "created_at": "2025-11-27 20:43:38"
+                }
+            ]
+        }
+    ]
+}

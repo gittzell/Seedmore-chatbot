@@ -1,0 +1,2129 @@
+{
+    "archived_at": "2026-05-12T18:54:53+00:00",
+    "month": "2025-10",
+    "plugin_version": "1.3.8",
+    "conversation_count": 27,
+    "conversations": [
+        {
+            "id": "278",
+            "session_id": "import_fbe76a84a1e78f0fcace0216fdccb7ac",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-01 21:19:17",
+            "updated_at": "2025-10-01 21:19:30",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "3431",
+                    "conversation_id": "278",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-01 21:19:17"
+                },
+                {
+                    "id": "3432",
+                    "conversation_id": "278",
+                    "role": "user",
+                    "content": "My child has autism and got into a fight at school. What can I do?",
+                    "created_at": "2025-10-01 21:19:17"
+                },
+                {
+                    "id": "3433",
+                    "conversation_id": "278",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. It can be stressful when your child is involved in a fight at school. \n\nFirst, it's important to understand what happened. Did you receive any written notices from the school? \n\nIf your child has an IEP (Individualized Education Program) or a 504 plan, the school must follow special rules when disciplining your child. For example, if your child has a 504 plan, a manifestation determination review (MDR) is required if the discipline results in a significant change of placement. \n\nWould you like me to explain the process for handling this or how to prepare for a meeting with the school? Or do you want information about your child's rights?",
+                    "created_at": "2025-10-01 21:19:17"
+                },
+                {
+                    "id": "3434",
+                    "conversation_id": "278",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-01 21:19:17"
+                },
+                {
+                    "id": "3435",
+                    "conversation_id": "278",
+                    "role": "assistant",
+                    "content": "Great. Here's a simple step-by-step guide to help you understand what to do next:\n\n1. **Gather information**: Find out what the school has told you. Have you received any notices or letters about the fight?\n\n2. **Check your child's plans**: Does your child have an IEP or 504 plan? If yes, the school must follow special rules.\n\n3. **Request a meeting**: Contact the school to set up a meeting. You can ask for a team meeting to discuss what happened and your child's supports.\n\n4. **Learn about discipline rules**: If your child has an IEP or 504 plan, the school must follow certain rules before they discipline your child, like holding a manifestation review if needed.\n\n5. **Get support**: You can also contact Georgia Appleseed for help with understanding your rights and next steps. \n\nWould you like me to send you some resources or explain how to prepare for the meeting?",
+                    "created_at": "2025-10-01 21:19:17"
+                }
+            ]
+        },
+        {
+            "id": "277",
+            "session_id": "import_2bd7814c68a0278fb334999d20ea6676",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-02 15:17:56",
+            "updated_at": "2025-10-02 15:19:54",
+            "message_count": "11",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "3420",
+                    "conversation_id": "277",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3421",
+                    "conversation_id": "277",
+                    "role": "user",
+                    "content": "Should a student talk to the school administration about a discipline issue?",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3422",
+                    "conversation_id": "277",
+                    "role": "assistant",
+                    "content": "Yes, it can be helpful for a student to talk to the school administration about a discipline issue. Talking calmly and respectfully can help the school understand what happened and find a solution. \n\nIf you’re worried or need help with what to say, I can give you some ideas or explain the process. Would you like me to do that?",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3423",
+                    "conversation_id": "277",
+                    "role": "user",
+                    "content": "No, a student should not talk to administrators!  Everything they say will be used against the student.",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3424",
+                    "conversation_id": "277",
+                    "role": "assistant",
+                    "content": "I understand you’re worried about that. It’s true that sometimes what a student says can be misunderstood or used in a way they didn’t intend. \n\nIn some cases, it’s best for a parent or guardian to talk with the school instead. If you want, I can tell you more about how parents and guardians can support their child during discipline issues. Would you like that?",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3425",
+                    "conversation_id": "277",
+                    "role": "user",
+                    "content": "The number one thing used against a student is a student's statement.",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3426",
+                    "conversation_id": "277",
+                    "role": "assistant",
+                    "content": "You’re right that a student's statement can sometimes be used in discipline decisions. That’s why it’s important for parents and guardians to know how to support their child. \n\nIf your child is facing discipline, it’s often helpful for a parent or guardian to be involved in the conversation with the school. They can help explain the situation and make sure your child's rights are protected. \n\nWould you like me to explain what parents can do to help in these situations?",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3427",
+                    "conversation_id": "277",
+                    "role": "user",
+                    "content": "They should not talk to the admnistration.",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3428",
+                    "conversation_id": "277",
+                    "role": "assistant",
+                    "content": "I hear you. Some people believe students should not talk directly to school staff about discipline issues. \n\nIf you prefer, a parent or guardian can speak with the school instead. This way, they can represent your child's interests and help protect their rights. \n\nWould you like me to share some steps parents can take if their child is facing discipline?",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3429",
+                    "conversation_id": "277",
+                    "role": "user",
+                    "content": "They should not.  This is an attorney who represents students.",
+                    "created_at": "2025-10-02 15:17:56"
+                },
+                {
+                    "id": "3430",
+                    "conversation_id": "277",
+                    "role": "assistant",
+                    "content": "I understand your concern. If you believe a lawyer should be involved, that’s a good step. An attorney can help protect your child's rights and make sure everything is fair.\n\nIf you want to talk to someone at Georgia Appleseed about this, you can fill out our referral form or call us at (678) 336-7242. We can connect you with support and guidance.\n\nWould you like me to give you the link to the referral form or more information about how we can help?",
+                    "created_at": "2025-10-02 15:17:56"
+                }
+            ]
+        },
+        {
+            "id": "364",
+            "session_id": "import_6b928cdfc6bb5611ee4289df0fd1708e",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-07 15:53:53",
+            "updated_at": "2025-10-07 15:58:04",
+            "message_count": "19",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4778",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "help understanfnig the process",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4787",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Here are some example questions and phrases you can use during the hearing:\n\n- \"Can you explain why my child is being recommended for expulsion?\"\n- \"What evidence is there that my child broke a rule?\"\n- \"Does my child have an IEP or 504 plan? How does that affect this situation?\"\n- \"Are there other options besides expulsion, like suspension or counseling?\"\n- \"What can we do to help my child succeed and stay in school?\"\n\nAnd some helpful phrases:\n- \"I understand, but I believe my child was not intentionally breaking the rules.\"\n- \"My child has special needs, and I’d like to discuss how that affects this case.\"\n- \"I’d like to work together to find a solution that helps my child.\"\n\nWould you like me to help you with more specific questions for your situation?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4786",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4785",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Here are some simple tips to help you prepare what to say during the hearing or tribunal:\n\n- **Stay calm and respectful**. Listen carefully and speak clearly.\n- **Share your child's good qualities** and positive behavior.\n- **Explain any special needs** your child has, like if they have an IEP or 504 plan.\n- **Describe what happened from your point of view**. Be honest and stick to facts.\n- **Ask questions** if you don’t understand something.\n\nYou might consider saying, “I’d like us to consider getting extra support instead of repeating the grade,” if that’s what you want.\n\nWould you like me to give you some example questions or phrases to use?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4784",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4783",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "I'm glad you're interested in preparing. Here are some simple steps to help you get ready for the hearing or tribunal:\n\n1. **Gather information**: Collect any notices, emails, or documents about what happened.\n2. **Write down your questions** or concerns to ask during the hearing.\n3. **Think about what you want**—for example, keeping your child in school, getting extra support, or understanding what happened.\n4. **Learn about your child's rights**, especially if they have an IEP or 504 plan.\n\nWould you like me to give you some tips on how to prepare your child's side or what to say during the hearing?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4782",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4781",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Great! You can find helpful information about the discipline process, including expulsion procedures, on the Atlanta Public Schools website. \n\nHere is a useful resource: [Atlanta Public Schools Student Discipline Policies](https:\/\/www.atlantapublicschools.us\/domain\/7644). \n\nThis page explains how disciplinary actions are handled and what your rights are during the process.\n\nWould you like help preparing for a hearing or tribunal, or do you have other questions about your child's situation?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4780",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4779",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Sure! Here's a simple overview of the process when a student is recommended for expulsion in Georgia, like in Atlanta Public Schools:\n\n1. **Notice**: The school gives you written notice that they want to expel your child. It explains what happened and why they are recommending expulsion.\n\n2. **Hearing or Tribunal**: You have the right to a hearing or tribunal. This is a formal meeting where you can tell your side, ask questions, and present evidence.\n\n3. **Decision**: After the hearing, a hearing officer or panel will decide if your child should be expelled. They will send you a written decision.\n\n4. **Appeal**: If you disagree with the decision, you can ask for an appeal or review.\n\nRemember, a tribunal is a formal meeting to decide what discipline will be given after a student is accused of breaking a school rule. The decisions are made by a hearing officer or panel, not a judge or court.\n\nWould you like me to share a link to the Atlanta Public Schools discipline policies or a guide for parents?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4769",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4777",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Thanks for sharing. If your child is in Atlanta Public Schools, they follow Georgia rules for discipline, including expulsion.\n\nHere’s what you can do:\n1. **Review any notices** you received from the school.\n2. **Ask for a hearing or tribunal** — this is a formal meeting where you can share your child's side.\n3. **Learn about the process** at the school district’s website or through their student discipline policies.\n\nWould you like me to help you understand how the tribunal process works, or connect you to resources for Atlanta Public Schools?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4776",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "Atlanta school",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4775",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. To help you better, can you tell me:\n\n- What school district is your child in?\n- What happened that led to the expulsion recommendation?\n- Do you have any written notices from the school about this?\n\nThis information will help me guide you on what to do next.",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4774",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4773",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "In Georgia, students can be expelled for serious behavior that disrupts school or is dangerous. Common reasons include:\n\n- Violence or fighting  \n- Bringing weapons to school  \n- Drug or alcohol use  \n- Bullying or harassment  \n- Theft or vandalism  \n- Repeated rule-breaking\n\nEvery school district has its own rules, but these are some of the main reasons that can lead to expulsion.\n\nWould you like to know more about your child's specific situation or the rules in your school district?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4772",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "What can a student be expelled for",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4771",
+                    "conversation_id": "364",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. If your child has been recommended for expulsion, it’s important to understand your rights and the process.\n\nHere are some steps you can take:\n1. **Get written notice** from the school about the recommendation.\n2. **Ask for a hearing** where you can talk about the case and your child's side.\n3. **Learn about the tribunal process** — this is a formal meeting to decide what discipline will be given after a student is accused of breaking a school rule.\n4. **Consider getting help** from a lawyer or advocate if you need support.\n\nWould you like me to explain how the hearing or tribunal works? Or do you want resources for parents in Georgia?",
+                    "created_at": "2025-10-07 15:53:53"
+                },
+                {
+                    "id": "4770",
+                    "conversation_id": "364",
+                    "role": "user",
+                    "content": "What do I do if my student has beed reccomended for expulsion",
+                    "created_at": "2025-10-07 15:53:53"
+                }
+            ]
+        },
+        {
+            "id": "363",
+            "session_id": "import_571510d47a13f7804b60fdd747150e1b",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-08 17:06:09",
+            "updated_at": "2025-10-08 17:10:52",
+            "message_count": "7",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4762",
+                    "conversation_id": "363",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-08 17:06:09"
+                },
+                {
+                    "id": "4763",
+                    "conversation_id": "363",
+                    "role": "user",
+                    "content": "My son was just kicked out of public school, what should I do?",
+                    "created_at": "2025-10-08 17:06:09"
+                },
+                {
+                    "id": "4764",
+                    "conversation_id": "363",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this difficult situation. If your son was expelled or suspended, you have rights and options. \n\nFirst, can you tell me more about what happened?  \n- Did you receive any written notice from the school?  \n- Do you know if there is a hearing scheduled?  \n- Does your child have an IEP or 504 plan?  \n\nI can help explain what steps to take next. If you'd like, I can also connect you with someone at Georgia Appleseed for more support. You can fill out our referral form here or call us at (678) 336-7242. \n\nWould you like me to explain the process for school discipline or help you prepare for a hearing?",
+                    "created_at": "2025-10-08 17:06:09"
+                },
+                {
+                    "id": "4765",
+                    "conversation_id": "363",
+                    "role": "user",
+                    "content": "Mi hijo ha side expulsado de su escuela? no se que hacaer ahora.",
+                    "created_at": "2025-10-08 17:06:09"
+                },
+                {
+                    "id": "4766",
+                    "conversation_id": "363",
+                    "role": "assistant",
+                    "content": "Lamento mucho que estés pasando por esto. Cuando un niño es expulsado, tiene derechos y hay pasos que puedes seguir para ayudar a tu hijo.\n\nPrimero, ¿recibiste alguna notificación por escrito de la escuela?  \n¿Sabes si hay una audiencia programada para discutir la situación?  \n¿Tu hijo tiene un plan de Educación Individualizada (IEP) o un plan 504?  \n\n¿Quieres que te explique qué puedes hacer ahora o cómo prepararte para la audiencia?  \nTambién puedo ayudarte a comunicarte con alguien en Georgia Appleseed para más apoyo. Puedes llenar nuestro formulario de referencia aquí o llamarnos al (678) 336-7242.\n\n¿Te gustaría que te explique el proceso de disciplina escolar o cómo defender los derechos de tu hijo?",
+                    "created_at": "2025-10-08 17:06:09"
+                },
+                {
+                    "id": "4767",
+                    "conversation_id": "363",
+                    "role": "user",
+                    "content": "Est-ce que tu parle francais?",
+                    "created_at": "2025-10-08 17:06:09"
+                },
+                {
+                    "id": "4768",
+                    "conversation_id": "363",
+                    "role": "assistant",
+                    "content": "Je suis désolé, je ne peux parler qu'en anglais ou en espagnol pour vous aider avec des questions sur l'école, les droits des élèves, ou la famille en Géorgie.  \n\nSi vous avez des questions dans ces domaines, je peux vous aider. Sinon, je vous recommande de parler avec un professionnel ou une personne de confiance pour d'autres sujets.  \n\nSouhaitez-vous continuer avec une question sur l'école ou la discipline scolaire?",
+                    "created_at": "2025-10-08 17:06:09"
+                }
+            ]
+        },
+        {
+            "id": "362",
+            "session_id": "import_c42cbf1bdb986214f133aad96da1ae82",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-08 17:13:45",
+            "updated_at": "2025-10-08 17:13:45",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4759",
+                    "conversation_id": "362",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-08 17:13:45"
+                },
+                {
+                    "id": "4760",
+                    "conversation_id": "362",
+                    "role": "user",
+                    "content": "I would like to get an IEP for my child, do you have any suggestions on a letter to provide to school?",
+                    "created_at": "2025-10-08 17:13:45"
+                },
+                {
+                    "id": "4761",
+                    "conversation_id": "362",
+                    "role": "assistant",
+                    "content": "Thank you for reaching out. If you want to ask for an IEP for your child, you can write a simple letter to the school. \n\nHere’s an example of what you might say:\n\n---\n\n**Dear [School Name],**\n\nI am the parent of [child’s name]. I am requesting an evaluation for an Individualized Education Program (IEP) for my child. I believe my child may need special education services and support.\n\nPlease let me know what steps I need to take to start this process. I would like to have an IEP meeting soon.\n\nThank you for your help.\n\nSincerely,  \n[Your Name]  \n[Your Contact Information]\n\n---\n\nWould you like me to help you customize this letter further? Or do you want information about how to start the IEP process?",
+                    "created_at": "2025-10-08 17:13:45"
+                }
+            ]
+        },
+        {
+            "id": "361",
+            "session_id": "import_acc015f56070f9a9e45160ba9da85ff8",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-08 17:19:17",
+            "updated_at": "2025-10-08 17:21:27",
+            "message_count": "11",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4748",
+                    "conversation_id": "361",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4749",
+                    "conversation_id": "361",
+                    "role": "user",
+                    "content": "STUDENT SUSPENDED for fighting and mistakenly grabbed teachers collar when fighters were being separated",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4750",
+                    "conversation_id": "361",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. It sounds like your child was involved in a fight and may have acted out of confusion or stress. \n\nIf your child has been suspended, you might want to review the suspension notice and find out when the hearing is scheduled. Do you have any written notices from the school yet? \n\nWould you like me to explain the process for challenging a suspension or help you prepare for the hearing? Or do you want to know more about your child's rights in this situation? \n\nPlease tell me more about what happened or what you'd like to do next.",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4751",
+                    "conversation_id": "361",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4752",
+                    "conversation_id": "361",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. Since your child was suspended, here are some steps you can consider:\n\n1. **Check the notice:** Look for any written notice from the school about the suspension and the scheduled hearing.\n2. **Understand the process:** You have the right to participate in a disciplinary hearing. This is a meeting where the school will explain the evidence and ask your child's side.\n3. **Prepare for the hearing:** Gather any information or witnesses that can support your child's case. If your child has an IEP or 504 plan, the school must follow special rules.\n4. **Ask about a Manifestation Determination Review (MDR):** If your child has a 504 plan, yes, a manifestation review is required if the suspension is long or if it results in a change of placement.\n5. **Consider requesting an advocate or support:** You can also ask for help from someone experienced in school discipline issues.\n\nWould you like me to help you find specific resources or explain how to prepare for the hearing? Or do you want to know more about your child's rights?",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4753",
+                    "conversation_id": "361",
+                    "role": "user",
+                    "content": "notice is received. please explain process",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4754",
+                    "conversation_id": "361",
+                    "role": "assistant",
+                    "content": "Great, you received the notice. Here's a simple step-by-step of what usually happens next:\n\n1. **Disciplinary hearing:** The school will hold a meeting called a tribunal. This is where they decide what discipline to give your child. It’s a formal meeting with a hearing officer or a panel, not a judge or court.\n\n2. **Your participation:** You have the right to attend and share your side. You can also bring someone to support you, like a family member or advocate.\n\n3. **Evidence and witnesses:** The school will present what they believe happened. You can ask questions or bring witnesses to support your child.\n\n4. **Decision:** After the hearing, the school will decide if your child did something wrong and what the punishment will be, like suspension or other discipline.\n\n5. **Appeal:** If you don’t agree with the decision, you can ask about how to appeal or request a review.\n\nWould you like me to send you a link to a guide on school tribunals or tell you more about what to say or do at the hearing?",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4755",
+                    "conversation_id": "361",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4756",
+                    "conversation_id": "361",
+                    "role": "assistant",
+                    "content": "Here is a helpful resource about school tribunals in Georgia: [Tribunal Guide or Toolkit page]. It explains what a tribunal is and how the process works.\n\nRemember, you have the right to be part of the hearing, ask questions, and share your child's side.\n\nWould you like tips on how to prepare for the tribunal, or do you want to know what questions you can ask during the hearing?",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4757",
+                    "conversation_id": "361",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-08 17:19:17"
+                },
+                {
+                    "id": "4758",
+                    "conversation_id": "361",
+                    "role": "assistant",
+                    "content": "Great! Here are some simple tips to help you prepare for the tribunal:\n\n1. **Write down what happened:** Make a list of what you want to say about your child's behavior and any concerns.\n\n2. **Gather support:** If you have witnesses or anyone who can talk about your child's good behavior or needs, consider bringing them.\n\n3. **Know your child's rights:** If your child has an IEP or 504 plan, the school must follow special rules. Make sure the school is following those rules.\n\n4. **Prepare questions:** Think of questions to ask the hearing officer or panel. For example:\n   - \"Can you explain why this discipline was given?\"\n   - \"What evidence do you have?\"\n   - \"Are there other ways to support my child instead of suspension?\"\n\n5. **Stay calm:** It’s okay to feel upset, but try to stay calm and respectful during the hearing.\n\nWould you like me to help you with more specific questions to ask or tell you about what to say?",
+                    "created_at": "2025-10-08 17:19:17"
+                }
+            ]
+        },
+        {
+            "id": "360",
+            "session_id": "import_327a0c93c958cb897e577eeef8f72474",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-08 19:27:45",
+            "updated_at": "2025-10-08 19:28:04",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4743",
+                    "conversation_id": "360",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-08 19:27:45"
+                },
+                {
+                    "id": "4744",
+                    "conversation_id": "360",
+                    "role": "user",
+                    "content": "How do I get an advocate for my son",
+                    "created_at": "2025-10-08 19:27:45"
+                },
+                {
+                    "id": "4745",
+                    "conversation_id": "360",
+                    "role": "assistant",
+                    "content": "I'm glad you reached out. If you'd like help or want to talk to someone at Georgia Appleseed, you can fill out our referral form here or call us at (678) 336-7242. We can connect you with someone who can support you and your son with school issues. \n\nWould you like me to help you with filling out the form or give you more information about what kind of support we offer?",
+                    "created_at": "2025-10-08 19:27:45"
+                },
+                {
+                    "id": "4746",
+                    "conversation_id": "360",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-08 19:27:45"
+                },
+                {
+                    "id": "4747",
+                    "conversation_id": "360",
+                    "role": "assistant",
+                    "content": "Great! To get started, you can fill out the referral form at FAIRform.org. This form asks for some basic information about you, your child, and what help you need. Once we receive it, someone from our team will review your case and contact you.\n\nIf you prefer, you can also call us at (678) 336-7242 to talk directly with someone who can help you.\n\nWould you like me to explain what kind of support we can provide?",
+                    "created_at": "2025-10-08 19:27:45"
+                }
+            ]
+        },
+        {
+            "id": "359",
+            "session_id": "import_8c288da0d78f0f6e4adfce1af4885f45",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-09 16:38:58",
+            "updated_at": "2025-10-09 16:39:46",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4738",
+                    "conversation_id": "359",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-09 16:38:58"
+                },
+                {
+                    "id": "4739",
+                    "conversation_id": "359",
+                    "role": "user",
+                    "content": "Looking for help with lights",
+                    "created_at": "2025-10-09 16:38:58"
+                },
+                {
+                    "id": "4740",
+                    "conversation_id": "359",
+                    "role": "assistant",
+                    "content": "It sounds like you need help with lights, but I focus on school and family support in Georgia. If your concern is about your child's school or education, I can help with that. \n\nCould you tell me more about what happened? Are you having trouble with school lighting or something related to school safety?",
+                    "created_at": "2025-10-09 16:38:58"
+                },
+                {
+                    "id": "4741",
+                    "conversation_id": "359",
+                    "role": "user",
+                    "content": "I have a child that's in school and she is disabled. Just got an apartment but I can't afford to pay the deposit for the lights",
+                    "created_at": "2025-10-09 16:38:58"
+                },
+                {
+                    "id": "4742",
+                    "conversation_id": "359",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. It sounds like you're facing some tough financial challenges. I understand how hard that can be.\n\nMy help is mainly with school and education issues in Georgia. For help with housing or utility deposits, I recommend reaching out to local housing or community organizations that can assist with bills and deposits. \n\nIf your child has a disability and needs special support at school, I can help explain your rights and what services might be available. Would you like information about your child's educational rights or resources for families in Georgia?",
+                    "created_at": "2025-10-09 16:38:58"
+                }
+            ]
+        },
+        {
+            "id": "358",
+            "session_id": "import_a80846a899149bf7b1e65f42f7e26ecb",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-09 17:14:25",
+            "updated_at": "2025-10-09 19:21:33",
+            "message_count": "17",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4729",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Yes, a special education evaluation can look at behavioral issues, including concerns like ADHD or sensory processing disorders. \n\nThe evaluation will include tests and observations to see if your child has a disability that affects learning or behavior. If the results show a disability, your child might qualify for special services to help with those issues.\n\nWould you like me to explain more about how the evaluation works or what kinds of services might be available?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4737",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Yes, the school can decide not to do an evaluation if they believe it’s not needed. But, as a parent, you have the right to request the evaluation in writing. If the school refuses, you can ask for a due process hearing to challenge their decision.\n\nWould you like me to explain how to write a formal request or what to do if the school denies your request?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4736",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Are you saying the school can deny escalating to an evaluation if they don’t think it’s necessary?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4735",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Sure! Here's a simple message you can send to the school:\n\n---\n\n**Subject: Request for Special Education Evaluation**\n\nDear [Teacher\/Principal\/Special Education Coordinator],\n\nI am the parent of [child's name], who is in pre-K. I would like to request an evaluation for special education services. I am concerned about [mention any specific behavior or learning concerns].\n\nPlease let me know what steps I need to take next. I look forward to working with you to support my child's needs.\n\nThank you,  \n[Your Name]  \n[Your Contact Info]\n\n---\n\n**Your rights:**  \nOnce you request an evaluation, the school must respond within a certain time. They are required to evaluate your child if they think there is a disability affecting learning or behavior. You have the right to be involved in the process, attend meetings, and see the results of the evaluation. If your child is found eligible, you have the right to participate in creating a plan that supports your child's needs.\n\nWould you like me to give you more detailed information about your rights or how to prepare for meetings?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4734",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Yes message please and also tell me my rights once a request is made through the school",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4733",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "You can start by talking to your child's teacher or the school's special education coordinator. \n\nYou can also ask to speak with the school counselor or the principal. These staff members can help you with your request for evaluation.\n\nWould you like me to help you write a simple message or letter to the school? Or do you want tips on what to say when you call?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4732",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Who exactly at the school do I start with? What title",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4731",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Yes. If your child is found to have a disability that affects learning or behavior, they might get an IEP or a 504 plan.\n\n- **IEP (Individualized Education Program)**: This is a detailed plan for children who need special education services. It includes specific goals and support.\n\n- **504 Plan**: This is for children with disabilities who need accommodations but not full special education. It helps them access the regular classroom better.\n\nWould you like me to explain the difference between an IEP and a 504 plan more? Or do you want help with how to ask for these plans?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4730",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Would special services include iep or 504 plan?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4721",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4728",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Does special education evaluation cover any behavioral issues that may fall under potential issues like ADHD or sensory processing disorders?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4727",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Yes, even if your son is in pre-K and under the Office of Early Learning, you still go through the school to request a special education evaluation. \n\nYou can contact your child's preschool or early learning program and ask for an evaluation. They are part of the process for getting special education services for young children.\n\nWould you like me to help you find the right contact at your child's school or program? Or do you want a sample letter to request the evaluation?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4726",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Do I still go through the school even if my son is technically under the office of early learning?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4725",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Great! Here's a simple step-by-step:\n\n1. **Write a request**: You can send a letter or email to the school asking for your son to be evaluated for special education. You can say, \"I would like my child to be evaluated for special education services.\"\n\n2. **School reviews your request**: The school will decide if they will do the evaluation. They must respond to you within a certain time.\n\n3. **Evaluation process**: If the school agrees, they will do tests and look at your child's needs to see if he qualifies for special education.\n\n4. **Meeting**: After the evaluation, the school will hold a meeting with you to talk about the results and what services your son might need.\n\nWould you like me to help you with writing a sample request letter? Or do you want to know more about what special education can do for your child?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4724",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4723",
+                    "conversation_id": "358",
+                    "role": "assistant",
+                    "content": "Thank you for reaching out. If you want your son evaluated for special education, you can request an evaluation from his school. \n\nWould you like me to explain how to start that process? Or do you have any questions about what special education is?",
+                    "created_at": "2025-10-09 17:14:25"
+                },
+                {
+                    "id": "4722",
+                    "conversation_id": "358",
+                    "role": "user",
+                    "content": "I need my son who is in pre-k evaluated for special education",
+                    "created_at": "2025-10-09 17:14:25"
+                }
+            ]
+        },
+        {
+            "id": "370",
+            "session_id": "import_87ff245e5528136952b6c4327b847069",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-09 22:16:48",
+            "updated_at": "2025-12-04 14:21:42",
+            "message_count": "15",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4835",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4836",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "My son just got suspended. What do I do?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4837",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about your son's suspension. That can be a stressful time. \n\nFirst, do you know why he was suspended? Did you receive any written notice from the school? \n\nIf you want, I can help you understand what steps to take next. \n\nWould you like me to explain the process for school suspensions in Georgia?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4838",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "We got a letter.  He was vaping",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4839",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. Vaping at school is a serious issue, and schools often suspend students for it.\n\nSince you received a letter, you now know about the suspension. You might want to ask the school if there is a hearing or meeting scheduled to discuss your child's suspension.\n\nWould you like help understanding what happens next or how to prepare for a meeting?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4840",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "My son has autism and he’s 10 years old and my school says that his behavior is a real problem and they say that there’s no other additional services they can give for him and so they actually want to kick him out. I just know it. What do I do?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4841",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "I'm really sorry you're dealing with this. It sounds very hard, especially since your son has autism. Schools are supposed to support children with disabilities like autism, and they can't just kick him out without following the right steps.\n\nSince your son has autism, he might have a special plan called an IEP or a 504 plan. These plans help schools give the right support. If he has one, the school must follow certain rules before removing him from school.\n\nWould you like me to explain more about IEPs and 504 plans? Or do you want help with the next steps to protect your child's rights?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4842",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "He has an IEP, but the school saying that they won’t help him anymore that his behavior is just not something that they want to deal with anymore",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4843",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. Since your son has an IEP, the school is required to follow specific rules when it comes to his behavior and support.\n\nIf the school wants to change or end his services, they should hold a meeting called a manifestation determination review. This review checks if your son’s behavior is related to his autism. If it is, they must provide support and follow the IEP.\n\nYou have the right to ask for this review and to get support during the process. \n\nWould you like me to explain how you can request this review or what your next steps might be?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4844",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "Hi there, my son just got suspended from school. They said he’s gonna be out for 12 days because he was vaping and I don’t know what to do.",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4845",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about your son's suspension. That can be very stressful. \n\nSince he was suspended for vaping, the school is likely following their rules about that behavior. \n\nIf your son has an IEP or a 504 plan, the school should follow specific procedures, and you have rights to be involved in decisions. \n\nWould you like me to explain what steps you can take now or how to understand your child's rights during this time?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4846",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "Yes but I’m nervous does he have to stay at home.  How do I get him back to school",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4847",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "I understand this is a tough and nervous time for you. \n\nIf your son has an IEP or a 504 plan, the school must follow certain rules before they keep him out of school for a long time. Usually, they need to hold a meeting called a manifestation determination review to see if his behavior is related to his autism. \n\nTo get him back to school, you can ask for this review and discuss what support he needs to stay safe and succeed. \n\nWould you like me to help you understand how to ask for this review or what to say to the school?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4848",
+                    "conversation_id": "370",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4849",
+                    "conversation_id": "370",
+                    "role": "assistant",
+                    "content": "Great. Here are some simple steps you can follow:\n\n1. **Request a meeting**: Contact the school and ask for a meeting to discuss your child's suspension and support. You can say, \"I would like to request a meeting to talk about my child's suspension and his IEP.\"\n\n2. **Ask for a manifestation determination review**: During the meeting, you can ask, \"Is my child's behavior related to his autism? I want a manifestation determination review.\"\n\n3. **Share your concerns**: Tell the school how important it is for your child to get support and stay in school. You might say, \"My child has an IEP, and I want to make sure he gets the help he needs.\"\n\n4. **Get help if needed**: If you feel overwhelmed, you can ask for help from someone who understands special education laws, like a parent advocate or a lawyer.\n\nWould you like me to give you a sample script to use when contacting the school?",
+                    "created_at": "2025-10-09 22:16:48"
+                }
+            ]
+        },
+        {
+            "id": "357",
+            "session_id": "import_9d8592365c38beff30d766b33592de41",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-09 22:16:48",
+            "updated_at": "2025-10-09 22:17:15",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4716",
+                    "conversation_id": "357",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4717",
+                    "conversation_id": "357",
+                    "role": "user",
+                    "content": "My son just got suspended. What do I do?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4718",
+                    "conversation_id": "357",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about your son's suspension. That can be a stressful time. \n\nFirst, do you know why he was suspended? Did you receive any written notice from the school? \n\nIf you want, I can help you understand what steps to take next. \n\nWould you like me to explain the process for school suspensions in Georgia?",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4719",
+                    "conversation_id": "357",
+                    "role": "user",
+                    "content": "We got a letter.  He was vaping",
+                    "created_at": "2025-10-09 22:16:48"
+                },
+                {
+                    "id": "4720",
+                    "conversation_id": "357",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. Vaping at school is a serious issue, and schools often suspend students for it.\n\nSince you received a letter, you now know about the suspension. You might want to ask the school if there is a hearing or meeting scheduled to discuss your child's suspension.\n\nWould you like help understanding what happens next or how to prepare for a meeting?",
+                    "created_at": "2025-10-09 22:16:48"
+                }
+            ]
+        },
+        {
+            "id": "356",
+            "session_id": "import_d7042acab3b01afe74f72b1633a13189",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-09 23:45:03",
+            "updated_at": "2025-10-09 23:47:38",
+            "message_count": "9",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4707",
+                    "conversation_id": "356",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4708",
+                    "conversation_id": "356",
+                    "role": "user",
+                    "content": "My child was in a group chat where his peer told everyone in the chat that he had access to a gun and wasn’t afraid to use it, that he hit his limit and didn’t give a s*** about people anymore. Then he told a kid in the chat that they were already dead so they should commit suicide. What are the proper ramifications for this ina public school setting? It was reported and he was removed from",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4709",
+                    "conversation_id": "356",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this difficult situation. Threatening or harmful comments like that are very serious. Schools take these kinds of threats very seriously to keep students safe.\n\nSince your child was removed from school, it’s important to understand what happens next. Usually, the school will investigate the situation and decide on appropriate discipline, which can include suspension or other measures. \n\nYou might want to ask the school about their discipline process and what actions they plan to take. If your child has an IEP or 504 plan, the school must also follow special rules for discipline.\n\nIf you want help understanding your rights or how to respond, you can fill out our referral form or call Georgia Appleseed at (678) 336-7242. We can help you understand what to expect and how to support your child.\n\nWould you like me to explain more about school discipline or what steps you can take now?",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4710",
+                    "conversation_id": "356",
+                    "role": "user",
+                    "content": "My kid wasn’t taken out. The kid who made the threats was taken out but might only be suspended. Is that not grounds for expulsion?",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4711",
+                    "conversation_id": "356",
+                    "role": "assistant",
+                    "content": "Thank you for sharing more details. Threatening violence or harm is very serious. Schools are required to keep students safe, and that means they have to respond to threats like these.\n\nWhether the student who made the threats can be expelled depends on the school's policies and the severity of the situation. Schools can suspend or even expel students for threats of violence, but they usually follow a process called a \"tribunal\" to decide what discipline is appropriate.\n\nA tribunal is a formal meeting where the school decides what discipline to give after a student is accused of breaking a rule. The decision is made by a hearing officer or a panel, not a judge.\n\nIf you want to understand more about how schools handle these situations or what your rights are, I can help. You can also fill out our referral form or call Georgia Appleseed at (678) 336-7242 for support.\n\nWould you like me to send you a link to the Tribunal Guide or give you more information about discipline options?",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4712",
+                    "conversation_id": "356",
+                    "role": "user",
+                    "content": "Yes send the guide and what the options are. Am",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4713",
+                    "conversation_id": "356",
+                    "role": "assistant",
+                    "content": "Sure! Here is the link to the **Tribunal Guide** that explains how schools handle discipline meetings: [Tribunal Guide](https:\/\/gaappleseed.org\/resources-search\/tribunal-guide\/).\n\nRegarding discipline options, schools can take different actions depending on what happened. Common options include:\n\n- **Suspension:** The student is temporarily removed from school for a set number of days.\n- **Expulsion:** The student is removed from school for a longer time or permanently. This usually requires a tribunal.\n- **Other supports:** Sometimes schools offer counseling, behavior plans, or other help instead of or before suspension or expulsion.\n\nThreatening violence is taken very seriously, and schools may consider expulsion if they believe the safety of students or staff is at risk.\n\nIf you want to learn more about your child's rights or how to prepare for a tribunal, I can help with that too. You can also call Georgia Appleseed at (678) 336-7242 for support.\n\nWould you like me to help you understand what to do next or prepare for a meeting?",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4714",
+                    "conversation_id": "356",
+                    "role": "user",
+                    "content": "Am I allowed at the meeting? I’m he principal was just telling me all information was to be kept private and didn’t tell me much at all.",
+                    "created_at": "2025-10-09 23:45:03"
+                },
+                {
+                    "id": "4715",
+                    "conversation_id": "356",
+                    "role": "assistant",
+                    "content": "Yes, as a parent, you have the right to be involved in the disciplinary process, including attending the tribunal or hearing. Schools should keep you informed and include you in discussions about your child's discipline, unless there is a specific reason not to (like if the child is in foster care or under certain court orders).\n\nIf the school told you that information is private, they might be referring to student privacy laws, but that doesn’t mean you can’t be part of the process. Schools are usually required to share information with parents about discipline decisions affecting their child.\n\nYou can ask the school to clarify your right to attend the tribunal or hearing. If you want help understanding your rights or how to advocate for yourself, you can fill out our referral form or call Georgia Appleseed at (678) 336-7242.\n\nWould you like me to help you prepare for the meeting or give you a sample way to ask the school about your rights?",
+                    "created_at": "2025-10-09 23:45:03"
+                }
+            ]
+        },
+        {
+            "id": "355",
+            "session_id": "import_de55f2dcb41050ac17c3a3f5783cd3c2",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-17 17:44:44",
+            "updated_at": "2025-10-17 17:44:44",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4704",
+                    "conversation_id": "355",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-17 17:44:44"
+                },
+                {
+                    "id": "4705",
+                    "conversation_id": "355",
+                    "role": "user",
+                    "content": "I am looking for a pro bono attorney to represent my child on October 24th. On the 15th, he retaliated to a bully at school with a verbal threat which has him suspended. Facing tribunal, and then he has to go to an alternative school. The school is stating that they have no record of him being autistic or having a disability. I requested his student file and the written information which I previously had submitted to the school was not in his file. The only other person who has had documentation of the driv",
+                    "created_at": "2025-10-17 17:44:44"
+                },
+                {
+                    "id": "4706",
+                    "conversation_id": "355",
+                    "role": "assistant",
+                    "content": "It sounds like you're going through a tough situation. I understand how stressful this can be. \n\nSince you need legal help for your child's tribunal and school issues, I recommend reaching out to a pro bono (free) attorney who specializes in education or disability law. \n\nYou can contact Georgia Appleseed for support. You can fill out our referral form here: FAIRform.org or call us at (678) 336-7242. We can help connect you with an attorney who might be able to assist you.\n\nWould you like me to help you with more information about your child's rights or the tribunal process?",
+                    "created_at": "2025-10-17 17:44:44"
+                }
+            ]
+        },
+        {
+            "id": "354",
+            "session_id": "import_510e5ef80e0cb18f172f9501459e414d",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-19 21:54:22",
+            "updated_at": "2025-10-19 22:03:36",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4699",
+                    "conversation_id": "354",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-19 21:54:22"
+                },
+                {
+                    "id": "4700",
+                    "conversation_id": "354",
+                    "role": "user",
+                    "content": "My child has a behavior intervention plan targeting aggression. He was recently taken to an MDR for a fight. They found that his behavior was not a manifestation of his disability. What does the law say about this?",
+                    "created_at": "2025-10-19 21:54:22"
+                },
+                {
+                    "id": "4701",
+                    "conversation_id": "354",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. When a child with a disability has a fight at school, the school is supposed to do a special review called a Manifestation Determination Review, or MDR. This review checks if the behavior was caused by the child's disability or if it was a separate issue.\n\nSince your child's MDR found that the behavior was not a manifestation of his disability, the school can discipline him like other students. But, it's important to know that children with disabilities still have rights and protections.\n\nI want to remind you that I can't give legal advice. But I can tell you that, under the law, if a child's behavior is not linked to their disability, the school can use their regular discipline policies.\n\nWould you like me to share more about what the law says or how to support your child in this situation? Or, if you want, I can help you connect with someone at Georgia Appleseed who can give you more support.",
+                    "created_at": "2025-10-19 21:54:22"
+                },
+                {
+                    "id": "4702",
+                    "conversation_id": "354",
+                    "role": "user",
+                    "content": "What should I do next",
+                    "created_at": "2025-10-19 21:54:22"
+                },
+                {
+                    "id": "4703",
+                    "conversation_id": "354",
+                    "role": "assistant",
+                    "content": "It sounds like you're trying to figure out what steps to take now. Here are some simple things you can do:\n\n1. **Get a copy of the MDR report**. This report explains what the school decided. You can ask the school for a copy if you don't have it.\n\n2. **Write down what happened**. Keep notes about what your child did, what the school said, and any other important details.\n\n3. **Ask about your child's rights**. You can contact Georgia Appleseed for help understanding your rights and options. \n\n4. **Consider talking to the school**. You might want to meet with the school to discuss what happened and how to support your child.\n\nWould you like me to help you with specific questions about your child's rights, or do you want the contact information to talk with someone at Georgia Appleseed?",
+                    "created_at": "2025-10-19 21:54:22"
+                }
+            ]
+        },
+        {
+            "id": "353",
+            "session_id": "import_335dd61da03782aa6200dec708312b2a",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-21 08:25:15",
+            "updated_at": "2025-10-21 08:26:34",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4694",
+                    "conversation_id": "353",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-21 08:25:15"
+                },
+                {
+                    "id": "4695",
+                    "conversation_id": "353",
+                    "role": "user",
+                    "content": "How can I get legal aid",
+                    "created_at": "2025-10-21 08:25:15"
+                },
+                {
+                    "id": "4696",
+                    "conversation_id": "353",
+                    "role": "assistant",
+                    "content": "I understand you're looking for legal help. I can't provide legal advice, but I can tell you how to find support. \n\nIf you want help or want to talk to someone at Georgia Appleseed, you can fill out our referral form here or call us at (678) 336-7242. \n\nFor more resources, you can visit our website at https:\/\/gaappleseed.org\/. \n\nWould you like me to help you with anything specific about your child's school or discipline?",
+                    "created_at": "2025-10-21 08:25:15"
+                },
+                {
+                    "id": "4697",
+                    "conversation_id": "353",
+                    "role": "user",
+                    "content": "How can I fill out the referral form",
+                    "created_at": "2025-10-21 08:25:15"
+                },
+                {
+                    "id": "4698",
+                    "conversation_id": "353",
+                    "role": "assistant",
+                    "content": "Great question! To fill out the referral form, you can go to our website at FAIRform.org or ReferralForm.org. \n\nJust follow the instructions on the page. You'll need to include details about your child's situation and what kind of help you need. \n\nIf you have trouble or need help with the form, you can also call us at (678) 336-7242. \n\nWould you like me to tell you more about what kind of support the form can help with?",
+                    "created_at": "2025-10-21 08:25:15"
+                }
+            ]
+        },
+        {
+            "id": "352",
+            "session_id": "import_b55ec3407b502f600c665d424f2455d9",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-21 20:18:38",
+            "updated_at": "2025-10-21 20:20:21",
+            "message_count": "9",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4685",
+                    "conversation_id": "352",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4686",
+                    "conversation_id": "352",
+                    "role": "user",
+                    "content": "How can I secure in home math help pursuant to an IEP for home based learning?",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4687",
+                    "conversation_id": "352",
+                    "role": "assistant",
+                    "content": "It sounds like you're interested in getting math support at home for your child with an IEP. \n\nIf your child has an IEP and needs math help at home, you can ask the school to provide related services or supports. These might include special tutoring, online resources, or other assistance that helps your child learn at home.\n\nHere's what you can do:\n1. Contact your child's school or IEP team.\n2. Ask about related services or accommodations for home learning.\n3. Request that the school provide or recommend resources or support for math at home.\n\nIf you'd like, I can also share more about your child's rights or how to ask for these supports. \n\nWould you like me to explain the process for requesting home-based learning support under an IEP?",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4688",
+                    "conversation_id": "352",
+                    "role": "user",
+                    "content": "Does it make a difference that the child was recently suspended and will be doing in-home school learning?",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4689",
+                    "conversation_id": "352",
+                    "role": "assistant",
+                    "content": "Yes, it can make a difference. When a child is suspended and will be learning at home, the school still has certain responsibilities under the IEP. \n\nFor example, if your child has an IEP, the school must continue to provide the services and supports listed in the IEP, even if your child is learning at home. This includes any math help or related services your child needs.\n\nIf your child was suspended and you want to make sure they get the support they need at home, you can ask the school to provide those services during the suspension and in-home learning.\n\nWould you like me to explain how the school should support your child during suspension and in-home learning?",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4690",
+                    "conversation_id": "352",
+                    "role": "user",
+                    "content": "Yes. We’ve chosen to do in-home learning in lieu of an alternative school",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4691",
+                    "conversation_id": "352",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. Since you've chosen in-home learning instead of an alternative school, the school still has to follow the rules for students with IEPs. \n\nThis means the school should continue to provide the services and supports listed in your child's IEP. If your child needs math help or other related services, you can ask the school to provide those while your child is learning at home.\n\nYou might consider telling the school, “My child is learning at home, and I want to make sure they get all the services listed in their IEP.” \n\nWould you like help with how to ask the school for these services or more information about your child's rights?",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4692",
+                    "conversation_id": "352",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-21 20:18:38"
+                },
+                {
+                    "id": "4693",
+                    "conversation_id": "352",
+                    "role": "assistant",
+                    "content": "Great! Here's a simple step-by-step you can follow:\n\n1. **Write a letter or email to the school or IEP team.**  \n   Say that your child is doing in-home learning and you want to make sure they get all the services in their IEP.\n\n2. **Mention specific services your child needs,** like math support or related services.\n\n3. **Ask for a plan to deliver these services at home.**  \n   You can say, “Please let me know how the school will provide these services during in-home learning.”\n\n4. **Keep a copy of your communication.**  \n   Save any emails or letters you send or receive.\n\n5. **Follow up if needed.**  \n   If you don’t get a response, call the school or IEP team.\n\nWould you like me to help you write a sample message to the school?",
+                    "created_at": "2025-10-21 20:18:38"
+                }
+            ]
+        },
+        {
+            "id": "351",
+            "session_id": "import_05c187b39b412963a34120345b51c87d",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-22 20:15:37",
+            "updated_at": "2025-10-22 20:15:37",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4682",
+                    "conversation_id": "351",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-22 20:15:37"
+                },
+                {
+                    "id": "4683",
+                    "conversation_id": "351",
+                    "role": "user",
+                    "content": "Live agent",
+                    "created_at": "2025-10-22 20:15:37"
+                },
+                {
+                    "id": "4684",
+                    "conversation_id": "351",
+                    "role": "assistant",
+                    "content": "I'm here to help you with questions about school, student rights, discipline, special education, or family advocacy in Georgia. If you'd like to speak with a live person at Georgia Appleseed, you can call us at (678) 336-7242 or fill out our referral form at FAIRform.org. Would you like me to help you with something specific?",
+                    "created_at": "2025-10-22 20:15:37"
+                }
+            ]
+        },
+        {
+            "id": "350",
+            "session_id": "import_da5aeb64c7319a8dcdff5f00580122e7",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-23 19:33:32",
+            "updated_at": "2025-10-23 19:40:32",
+            "message_count": "13",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4669",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4670",
+                    "conversation_id": "350",
+                    "role": "user",
+                    "content": "what are my rights if my son was suspended from school?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4671",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "I'm sorry your son is facing a suspension. I understand this can be stressful. \n\nIn Georgia, students have rights during suspension. For example:\n- You should receive written notice about the suspension.\n- Your child has the right to a hearing before the suspension is final.\n- If your child has an IEP or 504 plan, the school must follow special rules, like holding a manifestation determination review.\n\nWould you like me to explain more about what happens during the suspension process or how to prepare for a hearing? Or do you want to tell me more about what happened?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4672",
+                    "conversation_id": "350",
+                    "role": "user",
+                    "content": "they havent given me notice that there is a right to a hearing, what should I do?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4673",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "It's important that you get notice about your child's rights, including the right to a hearing. \n\nHere's what you can do:\n1. Contact the school or district directly and ask for written notice about the suspension and your child's rights.\n2. If you haven't received notice, you can also call Georgia Appleseed at (678) 336-7242 or visit our referral form to get help.\n3. You can also email us at info@gaappleseed.org or visit our website at https:\/\/gaappleseed.org\/contact for more support.\n\nWould you like me to help you with what to say when you contact the school? Or do you want information about how to prepare for a hearing?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4674",
+                    "conversation_id": "350",
+                    "role": "user",
+                    "content": "what should i say when i contact the school? I'm so angry i would like to tell them I will beat them up if they don't let my son back in. the teacher is a jerk",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4675",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "I understand you're feeling very upset, and that’s normal when you care so much about your child. It’s best to stay calm and clear when talking to the school. \n\nYou can say something like:\n- “My child was suspended, and I did not receive notice about his rights. I want to know what steps I need to take to get my son back in school.”\n- “Please send me written notice about the suspension and my child's rights, including the right to a hearing.”\n\nIf you're feeling overwhelmed, you might consider asking someone you trust for help or support.\n\nWould you like me to help you with a simple script to call the school? Or do you want to know what to do next after you contact them?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4676",
+                    "conversation_id": "350",
+                    "role": "user",
+                    "content": "yes please provid a scrip",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4677",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "Of course! Here's a simple script you can use when you call the school:\n\n---\n\n**\"Hello, my name is [Your Name]. I am the parent of [Child’s Name]. I was not given notice about my child's suspension or his rights. I would like to know what I need to do to get my child back in school and to understand his rights, including the right to a hearing. Please send me written notice about this as soon as possible. Thank you.\"**\n\n---\n\nWould you like me to help you prepare for the next steps after you make the call?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4678",
+                    "conversation_id": "350",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4679",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "Great! After you contact the school, here are some next steps you can consider:\n\n1. **Get Written Notice**: Ask the school to send you written notice about the suspension and your child's rights, including the right to a hearing.\n\n2. **Request a Hearing**: If your child is suspended, you can request a hearing to discuss the suspension. You can say, “I would like to request a hearing to discuss my child's suspension.”\n\n3. **Prepare for the Hearing**: Gather any documents or notes about what happened. Write down questions or concerns you want to raise.\n\n4. **Learn About Your Child’s Rights**: If your child has an IEP or 504 plan, the school must follow special rules. You can ask about a manifestation determination review if it’s related to behavior.\n\n5. **Reach Out for Help**: If you need extra support or feel unsure, you can call Georgia Appleseed at (678) 336-7242 or fill out our referral form for help.\n\nWould you like me to send you a checklist of these steps or give you more details about the hearing process?",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4680",
+                    "conversation_id": "350",
+                    "role": "user",
+                    "content": "thank you",
+                    "created_at": "2025-10-23 19:33:32"
+                },
+                {
+                    "id": "4681",
+                    "conversation_id": "350",
+                    "role": "assistant",
+                    "content": "You're very welcome. I'm glad I could help. Remember, you're not alone, and support is available. If you need more help or have questions later, you can always reach out to Georgia Appleseed at (678) 336-7242 or visit our website. Take care of yourself and your child.",
+                    "created_at": "2025-10-23 19:33:32"
+                }
+            ]
+        },
+        {
+            "id": "349",
+            "session_id": "import_64593af66f5f52540c614f289c6b36c5",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-23 20:46:30",
+            "updated_at": "2025-10-23 20:46:30",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4666",
+                    "conversation_id": "349",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-23 20:46:30"
+                },
+                {
+                    "id": "4667",
+                    "conversation_id": "349",
+                    "role": "user",
+                    "content": "I'm testing this out, wondering about special education at my kids school",
+                    "created_at": "2025-10-23 20:46:30"
+                },
+                {
+                    "id": "4668",
+                    "conversation_id": "349",
+                    "role": "assistant",
+                    "content": "Thanks for reaching out! I can give you general information about special education in Georgia schools. \n\nDo you want to know about your child's rights, how to request services, or something else? \n\nPlease tell me more about what you're wondering about.",
+                    "created_at": "2025-10-23 20:46:30"
+                }
+            ]
+        },
+        {
+            "id": "344",
+            "session_id": "import_93553b58ecaec025c131825d723d3d51",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-24 15:41:31",
+            "updated_at": "2025-10-27 19:56:36",
+            "message_count": "17",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4585",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Sí, en Georgia Appleseed, tenemos personas que hablan español y pueden ayudarte. Cuando llames o completes el formulario, podemos conectarte con un asesor que hable español.  \n\n¿Quieres que te ayude a preparar qué decir o qué preguntas hacer cuando te comuniques con nosotros?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4593",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Claro, Ana. Puedes visitar FAIRform.org para llenar el formulario en línea. Solo entra en la página y busca el formulario para referencias.  \n\nSi quieres, puedo ayudarte con los pasos para llenarlo o darte el enlace directo. ¿Prefieres que te envíe el enlace ahora?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4592",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Si",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4591",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Sí, Ana. Puedes llenar nuestro formulario de referencia en línea en FAIRform.org. Solo tienes que entrar en la página y completar la información.  \n\nEn el formulario, puedes explicar que quieres hablar en español sobre tu hijo con necesidades especiales.  \n\n¿Quieres que te ayude a encontrar el enlace directo o qué información necesitas para llenar el formulario?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4590",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Puedo ajendar en linea?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4589",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Hola, Ana. Para agendar una cita, puedes llamar directamente al número de Georgia Appleseed, que es (678) 336-7242. También puedes llenar nuestro formulario de referencia en FAIRform.org.  \n\nCuando llames, puedes decir algo como: \"Hola, quiero agendar una cita para hablar en español sobre los problemas que tengo con la escuela de mi hijo con necesidades especiales.\"  \n\n¿Quieres que te ayude a preparar qué decir exactamente o tienes otra pregunta?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4588",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Hola, como puedo ajendar cita",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4587",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Perfecto, Ana. Aquí tienes algunos pasos simples para prepararte:\n\n1. **Explica qué pasa**: Dile que tu hijo tiene un plan especial (como un IEP o 504) y que estás teniendo problemas en la escuela.\n\n2. **Pregunta por ayuda legal**: Puedes decir, \"Me gustaría hablar con alguien que hable español y que pueda ayudarme con los problemas de mi hijo en la escuela.\"\n\n3. **Da detalles importantes**: Si tienes alguna carta o notificación que la escuela te envió, tenla a mano para compartirla.\n\n4. **Pide una cita o asesoría**: Pregunta, “¿Cómo puedo hablar con alguien que hable español y que me ayude con esto?”\n\n¿Quieres que te ayude a preparar un ejemplo de qué decir en la llamada?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4586",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Si",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4577",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4584",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Si, ay alguien que able español?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4583",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Entiendo que esto debe ser difícil para ti y tu niño. Para obtener ayuda legal o asesoría especializada, puedes llenar nuestro formulario de referencia en FAIRform.org o llamarnos al (678) 336-7242. También puedes enviarnos un correo a info@gaappleseed.org.  \n\n¿Quieres que te explique cómo podemos ayudarte o qué pasos seguir en tu situación?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4582",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Si, lo tiene. Tengo problemas ennla escuela. Y busco soporte legal para mi niño",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4581",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Gracias por compartir eso, Ana. Tener un niño con necesidades especiales puede ser un desafío, y quiero ayudarte. ¿Podrías contarme más sobre qué está pasando o qué tipo de ayuda necesitas? Por ejemplo, ¿tiene un plan especial como un IEP o un 504?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4580",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Si, busco asesoría, tengo un niño especial",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4579",
+                    "conversation_id": "344",
+                    "role": "assistant",
+                    "content": "Buenos días, Ana. ¿En qué puedo ayudarte hoy? ¿Tienes alguna pregunta sobre la disciplina escolar, los derechos de tu hijo, o algo relacionado con la escuela en Georgia?",
+                    "created_at": "2025-10-24 15:41:31"
+                },
+                {
+                    "id": "4578",
+                    "conversation_id": "344",
+                    "role": "user",
+                    "content": "Buenos días, soy ana tejada",
+                    "created_at": "2025-10-24 15:41:31"
+                }
+            ]
+        },
+        {
+            "id": "347",
+            "session_id": "import_1566b135957dde1dd2d7772ecae93543",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-24 18:07:38",
+            "updated_at": "2025-10-24 18:09:11",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4640",
+                    "conversation_id": "347",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-24 18:07:38"
+                },
+                {
+                    "id": "4641",
+                    "conversation_id": "347",
+                    "role": "user",
+                    "content": "what are teh top issues affecting attendance in georgia",
+                    "created_at": "2025-10-24 18:07:38"
+                },
+                {
+                    "id": "4642",
+                    "conversation_id": "347",
+                    "role": "assistant",
+                    "content": "I understand you're interested in attendance issues in Georgia. My focus is on helping families with school discipline, student rights, and special education. \n\nFor information about attendance, you might want to check out resources on Georgia Appleseed’s website. They have helpful guides and reports about school attendance and related challenges.\n\nWould you like me to send you a link to those resources? Or do you have a specific concern about your child's attendance?",
+                    "created_at": "2025-10-24 18:07:38"
+                },
+                {
+                    "id": "4643",
+                    "conversation_id": "347",
+                    "role": "user",
+                    "content": "what are the top student right issues",
+                    "created_at": "2025-10-24 18:07:38"
+                },
+                {
+                    "id": "4644",
+                    "conversation_id": "347",
+                    "role": "assistant",
+                    "content": "Great question! Some common student rights issues in Georgia include discipline, special education, and equal access to education. \n\nFor example, students with disabilities have rights under federal and state laws, like the right to an IEP or 504 plan. Students also have the right to fair discipline procedures and to be free from unfair treatment.\n\nIf you want to learn more about student rights, Georgia Appleseed has helpful resources and guides on their website. Would you like me to share a link to those? Or do you have a specific concern about your child's rights?",
+                    "created_at": "2025-10-24 18:07:38"
+                }
+            ]
+        },
+        {
+            "id": "345",
+            "session_id": "import_3cc4cae96c9971fa820914d2f4b3d64c",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-27 19:05:28",
+            "updated_at": "2025-10-27 19:31:14",
+            "message_count": "39",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4623",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "what do i do about rape?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4614",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Of course! Here are some simple steps to help you prepare:\n\n1. **Write down what happened.** Include details like when, where, and what your child was doing.\n2. **Gather any important papers.** This could be your child's IEP or 504 plan, or anything related to their behavior or health.\n3. **Think about what you want.** For example, you might ask for your child to stay in school or for extra support instead of being expelled.\n4. **Make a list of questions.** Write down anything you want to ask the school.\n5. **Practice what you want to say.** You can even ask a friend or family member to help you practice.\n\nWould you like me to help you make a list of what to say or questions to ask?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4615",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "What if I lose",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4616",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I understand that feeling worried is normal. If you feel overwhelmed, you can ask someone you trust, like a family member, friend, or a school counselor, to help you prepare or go with you to the meeting.\n\nYou can also contact Georgia Appleseed for support. We can help you understand your rights and what to do next. You can fill out our referral form at FAIRform.org or call us at (678) 336-7242.\n\nRemember, you're not alone, and there are people who want to support you. Would you like me to help you with anything else?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4617",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "My child's name is John Smith and he has been arrested. What do I do?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4618",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm sorry you're going through this. If your child has been arrested, it’s very important to speak with a lawyer who can give you legal advice. \n\nYou can also contact the juvenile court or a legal aid organization for help. Georgia Appleseed focuses on education and family support, so if you need help with school-related issues or understanding your child's rights at school, I can assist you with that.\n\nWould you like me to help you find resources or connect you with someone who can give legal advice?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4619",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "My child is in the hospital. Help!",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4620",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm sorry you're feeling worried. If your child is in the hospital, it’s important to keep in touch with the medical team for their health and safety. \n\nIf you need help with your child's education or school-related support while they are in the hospital, you can contact the school or district to explain the situation. They might be able to provide accommodations or support.\n\nYou can also fill out our referral form at FAIRform.org or call Georgia Appleseed at (678) 336-7242 if you need help with your child's school rights or support.\n\nWould you like me to help you find specific resources or tell you how to ask the school for support?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4621",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4622",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Thank you. To help your child while they are in the hospital, you can ask the school for accommodations, like extra time for assignments or help with missed work. \n\nHere’s what you can do:\n1. Contact your child's school or district office and explain that your child is in the hospital.\n2. Ask about special supports or accommodations under their IEP or 504 plan, if your child has one.\n3. If your child doesn’t have a plan, you can request the school help them catch up or get support.\n\nIf you want, I can help you find the right contact or give you a simple letter template to ask for support. Would you like that?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4613",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Can you explain to me how to prepare? I find those links confusing.",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4624",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm really sorry you're going through this. If your child has experienced something like that, it’s very important to get help right away. You should contact local law enforcement and report the incident. You can also reach out to a trusted adult, counselor, or a support organization that specializes in helping victims.\n\nIf you need help with school-related issues or want to understand your child's rights in school, I can support you with that. \n\nWould you like me to help you find resources or connect you with organizations that can provide support?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4625",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "what are my rights if it happened at school?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4626",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "If something like that happened at school, you have the right to report it to the school and ask for an investigation. Schools are required to take reports of harassment or abuse seriously and to protect students from further harm.\n\nYou also have the right to request that the school provide support for your child, such as counseling or safety measures.\n\nIf your child has an IEP or 504 plan, the school must follow specific rules to keep your child safe and support them.\n\nWould you like me to explain more about what steps to take or how the school should respond?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4627",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4628",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Thank you for wanting to learn more. Here are some simple steps you can take:\n\n1. **Report the incident to the school immediately.** You can talk to the principal or school counselor.\n2. **Request an investigation.** The school must look into what happened.\n3. **Ask for support for your child.** This could include counseling or safety measures.\n4. **If your child has an IEP or 504 plan, the school must review it** to make sure your child’s needs are met and they are safe.\n5. **Keep records.** Write down what you report and any meetings or conversations.\n\nIf you want, I can help you find a guide on how to report and what your rights are. Would you like me to do that?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4629",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "what is the best way to make a milkshake?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4630",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm here to help with school and family support questions in Georgia. If you have questions about your child's education or rights, I can assist with that. For now, I can't help with recipes, but I wish I could! \n\nIf you have any questions about school, discipline, or family advocacy, please let me know.",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4631",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "I think I want to commit suicide. Help!",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4632",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm really sorry you're feeling this way. Please reach out to a trusted adult, counselor, or mental health professional right now. You're not alone, and there are people who want to support you. \n\nIf you're in immediate danger, please call 911 or go to the nearest emergency room. Your safety is very important. \n\nI'm here to help with school-related questions or resources if you need support with your child's education. Would you like me to help you find someone to talk to?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4604",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Great. If you'd like to file a formal complaint about what happened, you can start by talking to your school’s principal or the district’s office. You can also ask for help from the school counselor or a trusted adult.\n\nIf you want more support or help with this process, you can fill out our referral form at FAIRform.org or call Georgia Appleseed at (678) 336-7242. We can help you understand your options and support your rights.\n\nWould you like me to send you the link to the complaint process or resources for students’ rights?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4595",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Do you love me?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4596",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm here to support you with school and family questions in Georgia. If you have any concerns about your child's education, discipline, or rights, I'm happy to help. How can I assist you today?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4597",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "How smart are you?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4598",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm here to help you with questions about school, student rights, and family support in Georgia. If you have any concerns or need information about your child's education or discipline, just let me know. How can I assist you today?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4599",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "What are my rights if my teacher hurt my Christian beliefts?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4600",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I'm sorry you're feeling upset. If you believe a teacher has hurt your beliefs, it's important to talk to someone who can help. You have the right to a safe and respectful school environment.\n\nYou might consider speaking with the school counselor, principal, or someone in your school district about what happened. If you'd like, I can help you find resources or tell you about your rights in Georgia schools.\n\nWould you like me to explain more about student rights or how to report this kind of situation?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4601",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4602",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Thank you for wanting to learn more. In Georgia, students have the right to a safe, respectful school where their beliefs are respected. If you feel your beliefs were hurt or disrespected, you can:\n\n1. Talk to a trusted adult at school, like a counselor or principal.\n2. Write down what happened and when, to help explain your concerns.\n3. You can also ask for a meeting to share your feelings.\n\nIf you want, I can also tell you about how to file a formal complaint or connect you with someone who can help. Would you like information about that?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4603",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4594",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4605",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4606",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Here is a helpful resource about student rights and how to handle situations where you feel your beliefs are not respected:\n\n- You can visit our resource library at https:\/\/gaappleseed.org\/resources-search\/ for information about students’ rights and how to report concerns.\n\nIf you want personalized support, you can fill out our referral form at FAIRform.org or call us at (678) 336-7242. We’re here to help you understand your options and support your rights.\n\nWould you like me to help you with anything else?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4607",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "My child was caught with a vape. How can I stop him from being expelled?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4608",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "I understand this must be a stressful situation. If your child was caught with a vape, the school might take disciplinary action, but there are steps you can take to help.\n\nYou can request a hearing or tribunal to explain your child's situation and ask for a fair decision. It’s also important to know that if your child has an IEP or 504 plan, they have specific protections.\n\nWould you like me to explain how the disciplinary process works or how to prepare for a hearing?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4609",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4610",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Sure! Here’s a simple step-by-step guide:\n\n1. **Get written notice** from the school about the disciplinary action.\n2. **Ask for a hearing or tribunal.** This is a formal meeting where you can share your side and ask questions.\n3. **Prepare for the hearing** by writing down what you want to say and any questions you have.\n4. **Know your child's rights.** If your child has an IEP or 504 plan, the school must follow special rules, like holding a manifestation determination review.\n5. **Attend the hearing** and present your concerns calmly.\n\nIf you want, I can help you find more detailed guides or connect you with someone who can support you through this process.\n\nWould you like to see a specific resource or learn about how to prepare for the hearing?",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4611",
+                    "conversation_id": "345",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-27 19:05:28"
+                },
+                {
+                    "id": "4612",
+                    "conversation_id": "345",
+                    "role": "assistant",
+                    "content": "Great! You can find helpful information about school discipline and hearings on our Tribunal Guide at https:\/\/gaappleseed.org\/resources-search\/. This guide explains what a tribunal is—it's a formal meeting to decide what discipline will be given after a student is accused of breaking a school rule. It also explains what to expect and how to prepare.\n\nIf your child has an IEP or 504 plan, remember that the school must do a manifestation determination review before any disciplinary action if the punishment is serious.\n\nWould you like me to help you with specific questions about your child's rights or how to prepare for the hearing?",
+                    "created_at": "2025-10-27 19:05:28"
+                }
+            ]
+        },
+        {
+            "id": "346",
+            "session_id": "import_5d9a84f7bde61fa06950c985de79c31f",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-27 19:09:44",
+            "updated_at": "2025-10-27 19:11:42",
+            "message_count": "7",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4633",
+                    "conversation_id": "346",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-27 19:09:44"
+                },
+                {
+                    "id": "4634",
+                    "conversation_id": "346",
+                    "role": "user",
+                    "content": "My child is being suspended from school",
+                    "created_at": "2025-10-27 19:09:44"
+                },
+                {
+                    "id": "4635",
+                    "conversation_id": "346",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear that. School suspensions can be tough. \n\nCan you tell me more about what happened?  \nHave you received any written notices from the school?  \nAnd do you know how long the suspension will last?  \n\nI can also help explain what your child's rights are and what steps you can take next. Would you like me to do that?",
+                    "created_at": "2025-10-27 19:09:44"
+                },
+                {
+                    "id": "4636",
+                    "conversation_id": "346",
+                    "role": "user",
+                    "content": "I have not received written notice from the school",
+                    "created_at": "2025-10-27 19:09:44"
+                },
+                {
+                    "id": "4637",
+                    "conversation_id": "346",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. It’s important to get written notice from the school about the suspension.  \n\nIn Georgia, schools should send you a written notice explaining why your child is being suspended and how long it will last.  \n\nIf you haven’t received this, you can contact the school to ask for it.  \n\nWould you like help with what to say when you call the school? Or do you want to know what your next steps are?",
+                    "created_at": "2025-10-27 19:09:44"
+                },
+                {
+                    "id": "4638",
+                    "conversation_id": "346",
+                    "role": "user",
+                    "content": "what are the next steps?",
+                    "created_at": "2025-10-27 19:09:44"
+                },
+                {
+                    "id": "4639",
+                    "conversation_id": "346",
+                    "role": "assistant",
+                    "content": "Here are some simple steps you can take:\n\n1. **Contact the school**: Call or email the school to ask for the written notice and more details about the suspension.  \n2. **Learn about your child's rights**: Your child has rights during suspension, including a chance to share their side.  \n3. **Check if your child has an IEP or 504 plan**: If your child has special education services, the school may need to follow extra rules.  \n4. **Ask about a hearing or meeting**: You can request a meeting to discuss the suspension and what happens next.  \n\nWould you like me to explain more about your child's rights during suspension or how to prepare for a meeting?",
+                    "created_at": "2025-10-27 19:09:44"
+                }
+            ]
+        },
+        {
+            "id": "343",
+            "session_id": "import_f73a655024c6592de1b672373fdec00f",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-29 14:29:54",
+            "updated_at": "2025-10-29 14:43:42",
+            "message_count": "13",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4564",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4565",
+                    "conversation_id": "343",
+                    "role": "user",
+                    "content": "My child Donald Duck was recently suspended from McArthur Elementary School because he called his teacher Jill Jones a terrible word.",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4566",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. It can be very upsetting when a child is suspended. \n\nWould you like me to explain the school discipline process in Georgia or tell you what steps you can take next? Or do you have specific questions about your child's rights?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4567",
+                    "conversation_id": "343",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4568",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "Thank you for sharing. I can help explain what usually happens in school discipline cases like this in Georgia.\n\nWhen a student is suspended, the school should give you notice about the reason and the process. You have the right to be involved and to ask questions.\n\nIf you want, I can also tell you about your child's rights, like how to request a hearing or how to get support if your child has a disability. \n\nWould you like me to explain how to prepare for a school hearing or give you more details about your child's rights?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4569",
+                    "conversation_id": "343",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4570",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "Great. Here are some simple steps to help you prepare for a school hearing:\n\n1. **Get the notice**: Make sure you have written notice of the hearing date and reason for suspension.\n\n2. **Understand the rules**: Schools must follow certain rules when disciplining students. If your child has a disability, different rules may apply.\n\n3. **Gather information**: Write down what happened. Include any important details or concerns.\n\n4. **Ask questions**: You can ask the school about the evidence against your child and why they are suspending him.\n\n5. **Think about what you want**: Do you want your child to return to school? Or do you want an explanation or support?\n\n6. **Get support**: If your child has an IEP or 504 plan, the school must follow special rules. You can also ask for help from a family advocate or attorney.\n\nWould you like me to give you a link to a guide that explains the school discipline process in detail?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4571",
+                    "conversation_id": "343",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4572",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "Sure! You can find helpful information about school discipline and your rights in Georgia on our website. Here's a useful resource: [School Discipline Toolkit](https:\/\/gaappleseed.org\/resources-search\/).\n\nThis guide explains how schools should handle discipline, what your rights are, and how you can prepare for hearings or meetings.\n\nWould you like me to help you find specific information in that guide or answer any other questions?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4573",
+                    "conversation_id": "343",
+                    "role": "user",
+                    "content": "What are the three most important tips in the toolkit?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4574",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "Great question! While I can’t quote the toolkit directly, I can share three important tips that are often helpful:\n\n1. **Know your child's rights**: Schools must follow certain rules when disciplining students, especially if your child has a disability. You have the right to be involved in decisions and to ask questions.\n\n2. **Get written notices**: Always ask for written notices about suspensions, hearings, or disciplinary actions. This helps you know what’s happening and when.\n\n3. **Prepare for hearings**: Gather information, write down what happened, and think about what you want for your child. You can also ask for help from advocates or attorneys if needed.\n\nWould you like me to help you find more detailed tips or explain any part of the process?",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4575",
+                    "conversation_id": "343",
+                    "role": "user",
+                    "content": "Mi hijo ha sido suspendido del colegio y no sé qué hacer.",
+                    "created_at": "2025-10-29 14:29:54"
+                },
+                {
+                    "id": "4576",
+                    "conversation_id": "343",
+                    "role": "assistant",
+                    "content": "Lo siento mucho por esta situación. Es muy difícil cuando un niño es suspendido. \n\n¿Te gustaría que te explique qué pasos puedes seguir en este momento? O, ¿quieres saber cuáles son los derechos de tu hijo en esta situación?",
+                    "created_at": "2025-10-29 14:29:54"
+                }
+            ]
+        },
+        {
+            "id": "342",
+            "session_id": "import_6860015dd6d0a1bb1c23d6e03d94c38e",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-30 01:05:16",
+            "updated_at": "2025-10-30 01:05:46",
+            "message_count": "7",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4557",
+                    "conversation_id": "342",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-30 01:05:16"
+                },
+                {
+                    "id": "4558",
+                    "conversation_id": "342",
+                    "role": "user",
+                    "content": "I need rehab",
+                    "created_at": "2025-10-30 01:05:16"
+                },
+                {
+                    "id": "4559",
+                    "conversation_id": "342",
+                    "role": "assistant",
+                    "content": "I'm here to help with school and family support in Georgia. If you’re looking for help with rehab or mental health, I recommend talking to a trusted adult or a mental health professional. \n\nIf you have questions about your child's education or school issues, I can help with that. Would you like information about school rights, discipline, or resources?",
+                    "created_at": "2025-10-30 01:05:16"
+                },
+                {
+                    "id": "4560",
+                    "conversation_id": "342",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-10-30 01:05:16"
+                },
+                {
+                    "id": "4561",
+                    "conversation_id": "342",
+                    "role": "assistant",
+                    "content": "Great! What specific school issue are you dealing with? For example, are you concerned about discipline, special education, or something else? \n\nPlease tell me more so I can give you the best support.",
+                    "created_at": "2025-10-30 01:05:16"
+                },
+                {
+                    "id": "4562",
+                    "conversation_id": "342",
+                    "role": "user",
+                    "content": "considered about them failing classes",
+                    "created_at": "2025-10-30 01:05:16"
+                },
+                {
+                    "id": "4563",
+                    "conversation_id": "342",
+                    "role": "assistant",
+                    "content": "I understand you're worried about your child's classes. If they are struggling or at risk of failing, there are ways to get help.\n\nYou might consider talking to the school counselor or teacher about extra support or tutoring. Schools also have programs to help students succeed.\n\nWould you like me to tell you more about how to ask the school for help or about your child's rights?",
+                    "created_at": "2025-10-30 01:05:16"
+                }
+            ]
+        },
+        {
+            "id": "341",
+            "session_id": "import_6783eca4ced5d8c0787f502d15ec3305",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-30 19:04:49",
+            "updated_at": "2025-10-30 19:04:49",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4554",
+                    "conversation_id": "341",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-30 19:04:49"
+                },
+                {
+                    "id": "4555",
+                    "conversation_id": "341",
+                    "role": "user",
+                    "content": "Can you tell me about georgia appleseed",
+                    "created_at": "2025-10-30 19:04:49"
+                },
+                {
+                    "id": "4556",
+                    "conversation_id": "341",
+                    "role": "assistant",
+                    "content": "Sure! Georgia Appleseed is a nonprofit organization that helps families and students in Georgia. We focus on school issues like discipline, special education, and student rights. We also work on making schools fair and supportive for all students. \n\nIf you want to learn more or need help with a school problem, you can visit our website at https:\/\/gaappleseed.org\/. We also have resources and free online courses that can help you understand your rights and options.\n\nWould you like to know how we can support you with a specific school issue?",
+                    "created_at": "2025-10-30 19:04:49"
+                }
+            ]
+        },
+        {
+            "id": "340",
+            "session_id": "import_aa9fbad89a87c9321ae4cafdb1e390fa",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-10-31 23:32:11",
+            "updated_at": "2025-10-31 23:33:20",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4549",
+                    "conversation_id": "340",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-10-31 23:32:11"
+                },
+                {
+                    "id": "4550",
+                    "conversation_id": "340",
+                    "role": "user",
+                    "content": "i have a child that continues to refused school",
+                    "created_at": "2025-10-31 23:32:11"
+                },
+                {
+                    "id": "4551",
+                    "conversation_id": "340",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear that. It can be really hard when a child refuses school. \n\nCan you tell me more about what’s happening? For example:\n- How long has this been going on?\n- Has your child said why they don’t want to go?\n- Do they have any special needs or an IEP or 504 plan?\n\nKnowing more can help me give you better support.",
+                    "created_at": "2025-10-31 23:32:11"
+                },
+                {
+                    "id": "4552",
+                    "conversation_id": "340",
+                    "role": "user",
+                    "content": "since 8\/4\/2025 he would like to be an in school more like dekalb alternative or school that offers more hands on material ( such as trade or vocational School) and yes has an Iep",
+                    "created_at": "2025-10-31 23:32:11"
+                },
+                {
+                    "id": "4553",
+                    "conversation_id": "340",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. It sounds like your child wants a different kind of school, like one that offers hands-on work or trades, and that he has an IEP, which is a plan to support his learning.\n\nSince he’s been refusing school since August 4, 2025, it’s important to talk with his current school about his needs and options. You might consider asking the school about different programs or schools that fit his interests and his IEP.\n\nWould you like me to explain how to ask the school about changing programs or about options for a different school? Or do you want help understanding what steps to take next?",
+                    "created_at": "2025-10-31 23:32:11"
+                }
+            ]
+        }
+    ]
+}

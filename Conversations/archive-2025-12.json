@@ -1,0 +1,442 @@
+{
+    "archived_at": "2026-05-12T18:54:53+00:00",
+    "month": "2025-12",
+    "plugin_version": "1.3.8",
+    "conversation_count": 6,
+    "conversations": [
+        {
+            "id": "371",
+            "session_id": "import_2d258fdd9012a26f5687157af63b278d",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-12-03 21:46:32",
+            "updated_at": "2025-12-03 21:46:32",
+            "message_count": "3",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4850",
+                    "conversation_id": "371",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-12-03 21:46:32"
+                },
+                {
+                    "id": "4851",
+                    "conversation_id": "371",
+                    "role": "user",
+                    "content": "Rental assistance",
+                    "created_at": "2025-12-03 21:46:32"
+                },
+                {
+                    "id": "4852",
+                    "conversation_id": "371",
+                    "role": "assistant",
+                    "content": "I understand you're asking about rental assistance. My focus is on school and family support related to education in Georgia. \n\nIf you need help with housing or rental issues, I recommend visiting housing-justice.org. They have resources and links to housing support programs.\n\nIf your concern is about your child's school or education, I can help you find resources or explain your rights. Would you like to tell me more about what’s going on?",
+                    "created_at": "2025-12-03 21:46:32"
+                }
+            ]
+        },
+        {
+            "id": "369",
+            "session_id": "import_12fc92772924af70734e97ad337001c4",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-12-04 14:24:20",
+            "updated_at": "2025-12-04 14:25:29",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4830",
+                    "conversation_id": "369",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-12-04 14:24:20"
+                },
+                {
+                    "id": "4831",
+                    "conversation_id": "369",
+                    "role": "user",
+                    "content": "My son was charged with truancy. We have court",
+                    "created_at": "2025-12-04 14:24:20"
+                },
+                {
+                    "id": "4832",
+                    "conversation_id": "369",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about this situation. If your child is in court for truancy, it can be stressful. \n\nYou might want to get support or advice from someone who knows about school and legal issues in Georgia. \n\nYou can fill out our referral form or call Georgia Appleseed at (678) 336-7242 for help. \n\nWould you like me to give you more information about truancy or what to expect next?",
+                    "created_at": "2025-12-04 14:24:20"
+                },
+                {
+                    "id": "4833",
+                    "conversation_id": "369",
+                    "role": "user",
+                    "content": "Yes",
+                    "created_at": "2025-12-04 14:24:20"
+                },
+                {
+                    "id": "4834",
+                    "conversation_id": "369",
+                    "role": "assistant",
+                    "content": "Thank you. \n\nIn Georgia, truancy means your child has missed a lot of school without a good reason. Schools and courts can get involved if a child is truant. \n\nWhen your child is in court, the judge will look at the reasons for the absences and decide what should happen next. \n\nYou can ask for help preparing for the court or learn about your child's rights. \n\nWould you like me to explain how the court process works for truancy?",
+                    "created_at": "2025-12-04 14:24:20"
+                }
+            ]
+        },
+        {
+            "id": "368",
+            "session_id": "import_3a1945b5e419a683fe883da385ecd4f2",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-12-04 16:45:14",
+            "updated_at": "2025-12-04 16:45:49",
+            "message_count": "5",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4825",
+                    "conversation_id": "368",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-12-04 16:45:14"
+                },
+                {
+                    "id": "4826",
+                    "conversation_id": "368",
+                    "role": "user",
+                    "content": "I think a child I'm working with may need a 504 plan. Where should I start?",
+                    "created_at": "2025-12-04 16:45:14"
+                },
+                {
+                    "id": "4827",
+                    "conversation_id": "368",
+                    "role": "assistant",
+                    "content": "It’s good that you want to support the child. A 504 plan is a plan that helps kids get the support they need at school if they have a disability that affects learning or other activities.\n\nTo start, you can talk to the child's school. You might ask the school if they have tested the child for a disability or if they think the child needs a 504 plan.\n\nIf you want more information about 504 plans or how to get one, I can share helpful resources. Would you like me to do that?",
+                    "created_at": "2025-12-04 16:45:14"
+                },
+                {
+                    "id": "4828",
+                    "conversation_id": "368",
+                    "role": "user",
+                    "content": "I would love more information about 504 plans.",
+                    "created_at": "2025-12-04 16:45:14"
+                },
+                {
+                    "id": "4829",
+                    "conversation_id": "368",
+                    "role": "assistant",
+                    "content": "Great! A 504 plan is a plan that helps students with disabilities get support at school. It is part of a law called Section 504. \n\nThis plan can include things like extra time on tests, a quiet place to take tests, or other accommodations to help the student do well.\n\nA child with a 504 plan is entitled to a review called a \"manifestation determination review\" if they are disciplined and the discipline results in a big change in their school placement.\n\nIf you want to learn more, you can visit the Georgia Appleseed resource library here: https:\/\/gaappleseed.org\/resources-search\/\n\nWould you like help with what to do next or how to talk to the school about this?",
+                    "created_at": "2025-12-04 16:45:14"
+                }
+            ]
+        },
+        {
+            "id": "367",
+            "session_id": "import_4c4450315d5bbcf3d94994103af301e8",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-12-04 16:49:32",
+            "updated_at": "2025-12-04 16:55:44",
+            "message_count": "15",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4810",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4811",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "My son who has an IEP for severe intellectual delay was recently changed to a therapeutic day school due to bringing a fishing tool to school. The school deemed the tool a weapon and my child was moved to another location. Are you able to tell me when i will be able to request my child be moved back to his previous placement? My child has been coming home expressing concerns of his safety for the last week",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4812",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about your concerns. It sounds like you're worried about your child's safety and his placement at school. \n\nIn situations like this, you have the right to ask the school to review the placement decision. You can request a meeting called a \"manifestation determination review\" (MDR) if your child has an IEP. This review checks if the behavior that led to the change is related to your child's disability.\n\nYou also have the right to ask for a meeting to discuss your child's placement and safety. \n\nWould you like me to explain how to request this review or help you prepare for a meeting? Or do you want to know more about your child's rights in this situation?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4813",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4814",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "Great. Here's what you can do:\n\n1. **Request a meeting with the school**. You can ask for an IEP team meeting or a safety meeting.  \n2. **Ask for a manifestation determination review (MDR)**. Since your child has an IEP, the school must do this if they are changing his placement for more than 10 days or more serious discipline.  \n3. **Share your concerns**. Tell the school about your child's safety worries and how he feels about the new placement.  \n\nYou can say something like, “I am concerned about my child's safety and want to discuss his placement and behavior.”  \n\nWould you like me to help you with words to say or give you a step-by-step checklist?  \nOr would you like information about how to prepare for this meeting?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4815",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "yes, all of the above please",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4816",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "I’m glad to help. Here’s a simple step-by-step checklist and some ideas for what to say:\n\n### How to request a meeting and review:\n1. Call or email the school’s special education director or principal.\n2. Say, “I am concerned about my child's safety and placement. I would like to request an IEP meeting and a manifestation determination review.”\n3. Ask for a date and time that works soon.\n\n### What to share:\n- Explain that your child has been expressing safety concerns.\n- Say that you believe his current placement may not be the best for him.\n- Ask if they can review the decision and consider returning him to his previous placement if possible.\n\n### How to prepare:\n- Write down what your child has told you about feeling unsafe.\n- List any questions you have about the process.\n- Keep a copy of your child's IEP and any notices from the school.\n\n### About the manifestation determination review (MDR):\n- Since your child has an IEP, the school must do an MDR if they change his placement for more than 10 days or for serious discipline.\n- The MDR checks if your child's behavior is related to his disability.\n- If the behavior is related, the school must consider other options besides suspension or removal.\n\nWould you like me to give you some sample words to say when you call or email?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4817",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4818",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "Here’s a simple example of what you might say or write:\n\n---\n\n**Phone call or email example:**\n\n\"Hello, my name is [Your Name], and I am the parent of [Child’s Name], who has an IEP. I am very concerned about his safety and his recent placement change. I would like to request an IEP meeting and a manifestation determination review as soon as possible. I want to discuss how we can make sure he is safe and comfortable at school. Please let me know when we can meet. Thank you.\"\n\n---\n\nWould you like me to help you customize this further or give you a checklist of what to do next?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4819",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4820",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "Absolutely. Here's a simple step-by-step checklist for what to do next:\n\n### Next steps:\n\n1. **Contact the school**  \n   - Call or email the school’s special education director or principal.  \n   - Use the example message I gave or say something similar.\n\n2. **Request a meeting**  \n   - Ask for an IEP team meeting and a manifestation determination review (MDR).  \n   - Set a date that’s soon, especially if your child feels unsafe.\n\n3. **Share your concerns**  \n   - Tell the school about your child's safety worries and what he has said about feeling unsafe.  \n   - Mention that you want to work together to find the best placement.\n\n4. **Prepare for the meeting**  \n   - Write down what your child has told you about feeling unsafe.  \n   - Gather any notices or documents about your child's IEP and recent changes.\n\n5. **Attend the meeting**  \n   - During the meeting, ask questions and share your concerns.  \n   - If needed, ask for a safety plan or other supports for your child.\n\n---\n\nWould you like me to give you tips on what to say during the meeting or how to prepare questions?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4821",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "what if i feel my child isnt learning according to his IEP",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4822",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "That’s an important concern. If you feel your child isn’t learning or getting the support he needs, you can ask the school to review his IEP.  \n\nYou have the right to request an IEP meeting to discuss your child's progress. During the meeting, you can ask about the services and supports your child is receiving and whether they are enough.  \n\nYou might say, “I am concerned that my child isn’t making progress. I would like to review his IEP and see what additional support he might need.”  \n\nWould you like me to help you with specific questions to ask during the meeting or how to request a new evaluation?",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4823",
+                    "conversation_id": "367",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-12-04 16:49:32"
+                },
+                {
+                    "id": "4824",
+                    "conversation_id": "367",
+                    "role": "assistant",
+                    "content": "Here’s a simple way to ask for a review or additional support:\n\n---\n\n**What to say or write:**\n\n“Hello, I am the parent of [Child’s Name], who has an IEP. I am concerned that he isn’t making enough progress. I would like to review his current IEP and discuss if he needs more support or different services. Can we schedule a meeting soon?”\n\n---\n\n**Questions you can ask during the meeting:**\n\n- “Can you show me how my child is doing compared to his goals?”\n- “Are there additional supports or services that can help him learn better?”\n- “What can we do if he isn’t making progress after trying these supports?”\n- “Can we consider a new evaluation if I still have concerns?”\n\n---\n\nWould you like me to help you prepare a list of questions or give you tips for the meeting?",
+                    "created_at": "2025-12-04 16:49:32"
+                }
+            ]
+        },
+        {
+            "id": "366",
+            "session_id": "import_7eb862b55e4ad3c38114c0e810eef14a",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-12-04 21:30:10",
+            "updated_at": "2025-12-04 21:31:25",
+            "message_count": "9",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4801",
+                    "conversation_id": "366",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4802",
+                    "conversation_id": "366",
+                    "role": "user",
+                    "content": "My child was suspended form kindergarten of a week again",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4803",
+                    "conversation_id": "366",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear that. School suspensions can be hard for families. \n\nCan you tell me more about what happened? Have you received any written notices from the school? Do you know the reason for the suspension? \n\nIf you'd like, I can help explain what your child's rights are and what steps you can take next.",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4804",
+                    "conversation_id": "366",
+                    "role": "user",
+                    "content": "my child hit the teaher",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4805",
+                    "conversation_id": "366",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. It sounds like a difficult situation. \n\nWhen a child hits a teacher, the school usually looks at what happened and why. Schools often have rules about behavior and discipline for all students. \n\nWould you like me to explain how schools handle these kinds of situations or what your options might be? Or do you want help understanding your child's rights?",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4806",
+                    "conversation_id": "366",
+                    "role": "user",
+                    "content": "yes pls",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4807",
+                    "conversation_id": "366",
+                    "role": "assistant",
+                    "content": "Sure! Here’s a simple overview:\n\n- Schools usually investigate what happened when a child hits someone.\n- They may give consequences, like suspension, if they find the child was wrong.\n- If your child has a special education plan, like an IEP or 504 plan, the school must follow certain rules, like holding a meeting called a Manifestation Determination Review (MDR). This review checks if the behavior is connected to your child's disability.\n- You have the right to be involved in decisions about your child's discipline.\n- If you want, I can help you understand how to prepare for a meeting or what questions to ask.\n\nWould you like me to send you some helpful resources or explain the discipline process step-by-step?",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4808",
+                    "conversation_id": "366",
+                    "role": "user",
+                    "content": "yes",
+                    "created_at": "2025-12-04 21:30:10"
+                },
+                {
+                    "id": "4809",
+                    "conversation_id": "366",
+                    "role": "assistant",
+                    "content": "Great! Here are some simple steps you can take:\n\n1. **Get written notices**: Make sure you have any letters or emails from the school about the suspension.\n2. **Ask about a meeting**: Find out if the school is holding a meeting called a tribunal or disciplinary hearing about your child.\n3. **Know your rights**: If your child has a disability and a plan like an IEP or 504, the school must do a Manifestation Determination Review (MDR) before suspending for more than 10 days.\n4. **Prepare questions**: You can ask about why the suspension is happening and what happens next.\n5. **Get support**: If you need help understanding or want someone to speak for you, you can fill out our referral form or call Georgia Appleseed at (678) 336-7242.\n\nWould you like me to send you a link to a guide about school discipline or about special education rights?",
+                    "created_at": "2025-12-04 21:30:10"
+                }
+            ]
+        },
+        {
+            "id": "365",
+            "session_id": "import_673db35b59474627ae85b01841364380",
+            "thread_id": null,
+            "user_ip": "",
+            "user_role": "guest",
+            "started_at": "2025-12-05 16:50:20",
+            "updated_at": "2025-12-05 16:52:43",
+            "message_count": "13",
+            "status": "active",
+            "language": null,
+            "messages": [
+                {
+                    "id": "4788",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "Hello! I'm Seedmore. How can I help you?",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4789",
+                    "conversation_id": "365",
+                    "role": "user",
+                    "content": "my son just got kicked out of school I don't know what to do he was aytium",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4790",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "I'm sorry to hear about what happened. It sounds like you're worried about your son's situation. \n\nCan you tell me more about what happened? For example, do you know why he was asked to leave? \n\nIf you'd like, I can help you understand what your options are and guide you on what to do next.",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4791",
+                    "conversation_id": "365",
+                    "role": "user",
+                    "content": "they said that he was vaping he's 12",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4792",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. Vaping at age 12 is a serious concern, and schools usually take it very seriously. \n\nIf your son was disciplined or suspended, it’s important to understand your rights and what steps to take next. \n\nWould you like me to explain the process for school discipline or help you find resources? Or do you want to talk about how to support your son right now?",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4793",
+                    "conversation_id": "365",
+                    "role": "user",
+                    "content": "yes pls explain what is happing",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4794",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "Sure, I can explain what usually happens in a situation like this. \n\nWhen a student is accused of doing something like vaping at school, the school might hold a meeting called a tribunal. This is a formal meeting to decide what discipline will be given. \n\nThe school will give you a notice about the hearing, and you can be part of it. During the tribunal, they will ask your child what happened. A hearing officer or a panel will decide what discipline to give. \n\nIf your child has a disability or a plan like an IEP or 504 plan, the school must follow special rules to make sure your child's rights are protected. For example, they should do a manifestation determination review to see if the behavior is related to the disability. \n\nWould you like me to help you find the specific rules or guides for this process? Or do you want to know what steps you should take now?",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4795",
+                    "conversation_id": "365",
+                    "role": "user",
+                    "content": "they said that he will be out for 3 days",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4796",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. A 3-day suspension is a common disciplinary action for vaping. \n\nDuring this time, your child should have the chance to catch up on schoolwork and rest. It's also a good time to talk with your child about what happened and how to move forward. \n\nIf your child has an IEP or 504 plan, the school must follow special rules, like holding a manifestation determination review if the suspension is long or if they are considering more than 10 days of suspension. \n\nWould you like me to explain more about your child's rights during suspension? Or do you want help with what to do next?",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4797",
+                    "conversation_id": "365",
+                    "role": "user",
+                    "content": "I don't think he has an IEP but he does have autism",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4798",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "Thank you for sharing that. If your son has autism, the school should follow special rules to support him, even if he doesn't have an IEP. \n\nFor example, if he has a 504 plan, the school must do a manifestation determination review if disciplinary action results in a significant change of placement or more than 10 days of suspension. \n\nSince he was suspended for 3 days, the school should have followed the rules for students with disabilities. \n\nWould you like me to help you find out if he has a 504 plan or guide you on what to do next? Or do you want information about his rights during suspension?",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4799",
+                    "conversation_id": "365",
+                    "role": "user",
+                    "content": "mi marido ya esta conmigo ahora no hable ingles",
+                    "created_at": "2025-12-05 16:50:20"
+                },
+                {
+                    "id": "4800",
+                    "conversation_id": "365",
+                    "role": "assistant",
+                    "content": "Entiendo. Si quieres, puedo seguir ayudándote en español. Solo dime qué necesitas y te apoyaré.",
+                    "created_at": "2025-12-05 16:50:20"
+                }
+            ]
+        }
+    ]
+}
